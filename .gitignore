@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Data, models, indexes, run files (large; rebuilt or downloaded)
+data/raw/
+data/processed/
+artifacts/
+runs/
+
+# Secrets
+.env
+.env.*
+
+# Web
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+
+# OS
+.DS_Store

@@ -1,0 +1,231 @@
+{
+  "$defs": {
+    "DocTrace": {
+      "additionalProperties": false,
+      "properties": {
+        "product_id": {
+          "title": "Product Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "brand": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Brand"
+        },
+        "color": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Color"
+        },
+        "label": {
+          "anyOf": [
+            {
+              "enum": [
+                "E",
+                "S",
+                "C",
+                "I"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Human judgement; null = unjudged",
+          "title": "Label"
+        },
+        "stages": {
+          "additionalProperties": {
+            "$ref": "#/$defs/StagePosition"
+          },
+          "propertyNames": {
+            "enum": [
+              "bm25",
+              "dense",
+              "hybrid",
+              "l1",
+              "l2"
+            ]
+          },
+          "title": "Stages",
+          "type": "object"
+        }
+      },
+      "required": [
+        "product_id",
+        "title",
+        "stages"
+      ],
+      "title": "DocTrace",
+      "type": "object"
+    },
+    "Stage": {
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "enum": [
+            "bm25",
+            "dense",
+            "hybrid",
+            "l1",
+            "l2"
+          ],
+          "title": "Name",
+          "type": "string"
+        },
+        "label": {
+          "description": "Human-readable name, e.g. 'LightGBM (LambdaMART)'",
+          "title": "Label",
+          "type": "string"
+        },
+        "input_count": {
+          "title": "Input Count",
+          "type": "integer"
+        },
+        "output_count": {
+          "title": "Output Count",
+          "type": "integer"
+        },
+        "latency_ms": {
+          "title": "Latency Ms",
+          "type": "number"
+        }
+      },
+      "required": [
+        "name",
+        "label",
+        "input_count",
+        "output_count",
+        "latency_ms"
+      ],
+      "title": "Stage",
+      "type": "object"
+    },
+    "StagePosition": {
+      "additionalProperties": false,
+      "properties": {
+        "rank": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "1-based rank at this stage; null if the doc was cut before it",
+          "title": "Rank"
+        },
+        "score": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Score"
+        }
+      },
+      "required": [
+        "rank",
+        "score"
+      ],
+      "title": "StagePosition",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "query": {
+      "title": "Query",
+      "type": "string"
+    },
+    "query_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "ESCI query id when the query is judged",
+      "title": "Query Id"
+    },
+    "source": {
+      "enum": [
+        "static",
+        "live"
+      ],
+      "title": "Source",
+      "type": "string"
+    },
+    "stages": {
+      "items": {
+        "$ref": "#/$defs/Stage"
+      },
+      "title": "Stages",
+      "type": "array"
+    },
+    "docs": {
+      "description": "Every doc that reached at least the L1 stage",
+      "items": {
+        "$ref": "#/$defs/DocTrace"
+      },
+      "title": "Docs",
+      "type": "array"
+    },
+    "total_latency_ms": {
+      "title": "Total Latency Ms",
+      "type": "number"
+    },
+    "metrics": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Per-query metrics (e.g. ndcg@10) when judgements exist",
+      "title": "Metrics"
+    }
+  },
+  "required": [
+    "query",
+    "source",
+    "stages",
+    "docs",
+    "total_latency_ms"
+  ],
+  "title": "SearchResponse",
+  "type": "object"
+}

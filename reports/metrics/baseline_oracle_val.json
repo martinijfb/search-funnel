@@ -1,0 +1,33 @@
+{
+  "name": "baseline_oracle_val",
+  "split": "val",
+  "config": {
+    "system": "oracle",
+    "gains": {
+      "E": 3,
+      "S": 2,
+      "C": 1,
+      "I": 0
+    }
+  },
+  "results": {
+    "ndcg@10": {
+      "mean": 1.0,
+      "n": 2089
+    },
+    "mrr@10": {
+      "mean": 1.0,
+      "n": 2089
+    },
+    "precision@10": {
+      "mean": 0.9276208712302537,
+      "n": 2089
+    },
+    "recall@10": {
+      "mean": 0.6936161536501185,
+      "n": 2089
+    }
+  },
+  "git_commit": null,
+  "created": "2026-09-23T12:23:36+00:00"
+}
