@@ -1,0 +1,38 @@
+{
+  "sum": {
+    "method": "sum",
+    "weights": {
+      "title": 1.0,
+      "brand": 0.2,
+      "color": 0.1,
+      "bullets": 0.2,
+      "description": 0.0
+    },
+    "k1": 0.5,
+    "b": {
+      "title": 0.9,
+      "brand": 0.75,
+      "color": 0.75,
+      "bullets": 0.5,
+      "description": 0.75
+    }
+  },
+  "bm25f": {
+    "method": "bm25f",
+    "weights": {
+      "title": 1.0,
+      "brand": 1.0,
+      "color": 0.75,
+      "bullets": 0.2,
+      "description": 0.1
+    },
+    "k1": 0.5,
+    "b": {
+      "title": 0.9,
+      "brand": 0.75,
+      "color": 0.75,
+      "bullets": 0.75,
+      "description": 0.3
+    }
+  }
+}
