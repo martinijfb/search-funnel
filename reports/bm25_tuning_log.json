@@ -1,0 +1,4811 @@
+[
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47766025655827377
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.0,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4632604992116987
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.1,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.46604071946245634
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.468613642873631
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47194872795875775
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.5,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4742540266931766
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.75,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4774357422036614
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4761203128250669
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.1,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4771096357144539
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.2,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47746015839398287
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47802156877475466
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47831002912498644
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.477995265501053
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.45819035605884034
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.1,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4651824376820031
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.2,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4698254181567124
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.35,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47361547388817576
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.5,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47662207660078104
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.47871465142049835
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5521920816859464
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.1
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5513828892743415
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.2
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5475649312994236
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.35
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5388669305161283
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.5
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5268405449527743
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.75
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5033482834922652
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5557153531077598
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5561787744979193
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 1.6,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5468775346853589
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 2.0,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5414662440396926
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 3.0,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5288088647505208
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.3,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5492722830328032
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.5,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5522389336309801
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5574856230757196
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.3,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5554075405737453
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5562909325726568
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.9,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5566378186683817
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5574856230757196
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.5
+   }
+  },
+  "recall@500": 0.5574856230757196
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.9
+   }
+  },
+  "recall@500": 0.5574856230757196
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.0,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5645895983232815
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.1,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5669522850434107
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5678439258389354
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5684763601903472
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.5,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5684599177010377
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.75,
+    "color": 0.5,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5643879145385219
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.0,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.568471486862346
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.1,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5687795021446002
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5693721011401561
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.35,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5687633754196632
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.566082428613033
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 1.0,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5615158908940105
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.0,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5793346736981916
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.1,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5906662950462962
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5954038616388092
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.35,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5933691843276411
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.5,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5865319244449665
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 1.0,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5501408060582833
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5943480015349417
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.2
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5888108399351666
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.35
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5713568202964626
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.5
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5498970318585514
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.75
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5128125336263633
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 1.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.4755105094963543
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5981284944087107
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5893663818448587
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 1.6,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5828024867218684
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 2.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5763967229471897
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 3.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5638561172062222
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.3,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5901410452787454
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.5,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5947333652311694
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5965892713979887
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.3,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5981021818128858
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.597955420554607
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.9,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5978557458327607
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5981284944087107
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.5
+   }
+  },
+  "recall@500": 0.5981284944087107
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.9
+   }
+  },
+  "recall@500": 0.5981284944087107
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.0,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5960154032894834
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.1,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5990529821477762
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5994382165306494
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.5,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5927016167081415
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.75,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.577297419564548
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5522705804276274
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.0,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6003961609282736
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6004895623173919
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5975194593155573
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.5,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5935996057457854
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5835826638433894
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 1.0,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5697793165985355
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.0,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5857564627451582
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.1,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5975954191084976
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.35,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5979869107287497
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.5,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5896725530049254
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.75,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5735413355541846
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 1.0,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5535031797264314
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5979918617755682
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.2
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5912531269182304
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.35
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.573940323627383
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.5
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5539129750004381
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.75
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5148695923387017
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 1.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.477752770552058
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5961514484898417
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5898922205762545
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 1.6,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5828899492595883
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 2.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5758084820234828
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 3.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.562608893649823
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.3,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5925990397428126
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.5,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5965063719038465
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5995971361059547
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.3,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6003913077683931
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.600519378572934
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.9,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6003258116261599
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.600519378572934
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.5
+   }
+  },
+  "recall@500": 0.600519378572934
+ },
+ {
+  "config": {
+   "method": "sum",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.9
+   }
+  },
+  "recall@500": 0.600519378572934
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5831597995292046
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.0,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5765961200804208
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.1,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.579032609373858
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5796681744513917
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5804926989496925
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.5,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5811224045217864
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.75,
+    "color": 1.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5822911371976909
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.0,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5814568682969384
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.1,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5816207142065735
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.2,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5818555099824522
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5823730416796595
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5827882825104542
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 1.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5831456692643064
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.0,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5528819359728585
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.1,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5679704908433223
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.2,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.578565588820233
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.35,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5851247248261925
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5884327622340693
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.75,
+    "description": 1.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5871339814013531
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.0
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6082508921451927
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6094394159660786
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.2
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6093396129000487
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.35
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6077420637524885
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.5
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6047258210203054
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.75
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5965032045388009
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6186649248225379
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6154928099342163
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 1.6,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6024326958912971
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 2.0,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5944426477441246
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 3.0,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.5786798713887442
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.3,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6138941538083565
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.5,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6160063869041595
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6187936539374633
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.3,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6145817881238509
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.617524355978237
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.9,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6186489015833578
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.618938409604327
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.5
+   }
+  },
+  "recall@500": 0.6186505992261758
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.9
+   }
+  },
+  "recall@500": 0.6187576010833388
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.0,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6143696618893018
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.1,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6163737608179667
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6170508147918848
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.617787528733783
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.5,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6183266020301804
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.75,
+    "color": 1.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6187004346198628
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.0,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6188859138447134
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.1,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6188140139924859
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.2,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6189554531451804
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6190621046652357
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6189942423955037
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6187773641072297
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.0,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6031964445910265
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.1,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6218377282127591
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6260283020246106
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.35,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6235458692774373
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.75,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6083493553513348
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 1.0,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5988094339563278
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6223536994455575
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.2
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6238902573533015
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.35
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6182304529656736
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.5
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6096534525600052
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.75
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5975833838072054
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 1.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5855814932585026
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6211261519495469
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6112132818715875
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 1.6,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6020290527409592
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 2.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5949747605518809
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 3.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.579459369952733
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.3,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6200221777646008
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.5,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6227827124322657
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6254348769890199
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.3,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6228714532995944
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6246088331502561
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.9,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6259347587002544
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.5
+   }
+  },
+  "recall@500": 0.6251493094788235
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6251807314522358
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.9
+   }
+  },
+  "recall@500": 0.625032476176398
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.0,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6215900273703133
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.1,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6234817593676143
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.2,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6241535603785375
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.35,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6252866033302994
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.5,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6253255321080582
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 0.75,
+    "color": 0.35,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6254678998758179
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.0,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6257440247425107
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.1,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.625777909838393
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.2,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6259141491464328
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.5,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6261711652093657
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6261862030474269
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 1.0,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6258744412034145
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.0,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.603307854437858
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.1,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6218055667877047
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.35,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.623470095554335
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6079978273727236
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 1.0,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5990260202902411
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6222471944599185
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.2
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6239551933126155
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.35
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6185866122865935
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.5
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6100847472532439
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.75
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5977405222577816
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 1.0
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.585600527911055
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.8,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6208435713842123
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 1.2,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6111021195005889
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 1.6,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6022407691229139
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 2.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.595166939815722
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 3.0,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.5802755263574735
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.3,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6199694244603697
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.5,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6227839262984983
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.75,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6254949226897859
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.3,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6226788105142289
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.5,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.624451464723732
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.9,
+    "description": 0.3
+   }
+  },
+  "recall@500": 0.6258094890684086
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.5
+   }
+  },
+  "recall@500": 0.625458207527936
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.75
+   }
+  },
+  "recall@500": 0.6254018124157678
+ },
+ {
+  "config": {
+   "method": "bm25f",
+   "weights": {
+    "title": 1.0,
+    "brand": 1.0,
+    "color": 0.75,
+    "bullets": 0.2,
+    "description": 0.1
+   },
+   "k1": 0.5,
+   "b": {
+    "title": 0.9,
+    "brand": 0.75,
+    "color": 0.75,
+    "bullets": 0.75,
+    "description": 0.9
+   }
+  },
+  "recall@500": 0.6250379604128444
+ }
+]
