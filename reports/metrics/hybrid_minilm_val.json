@@ -1,0 +1,42 @@
+{
+  "name": "hybrid_minilm_val",
+  "split": "val",
+  "config": {
+    "stage": "hybrid",
+    "model": "minilm",
+    "rrf_k": 400,
+    "dense_weight": 1.0
+  },
+  "results": {
+    "recall@100": {
+      "mean": 0.46042215581717777,
+      "n": 2089
+    },
+    "recall@500": {
+      "mean": 0.6613522454737896,
+      "n": 2089
+    },
+    "recall@1000": {
+      "mean": 0.724322610580244,
+      "n": 2089
+    },
+    "ndcg@10": {
+      "mean": 0.2893171901556708,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.7115366203925324,
+      "n": 2089
+    },
+    "recall@500_exact": {
+      "mean": 0.7352913608140437,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7242117938227106,
+      "n": 2089
+    }
+  },
+  "git_commit": "bd11f70",
+  "created": "2026-09-24T01:15:42+00:00"
+}

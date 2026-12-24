@@ -1,0 +1,42 @@
+{
+  "name": "hybrid_bge-small-ft_val",
+  "split": "val",
+  "config": {
+    "stage": "hybrid",
+    "model": "bge-small-ft",
+    "rrf_k": 200,
+    "dense_weight": 1.5
+  },
+  "results": {
+    "recall@100": {
+      "mean": 0.4993647886009632,
+      "n": 2089
+    },
+    "recall@500": {
+      "mean": 0.7040168221275614,
+      "n": 2089
+    },
+    "recall@1000": {
+      "mean": 0.7663851992592223,
+      "n": 2089
+    },
+    "ndcg@10": {
+      "mean": 0.319674006580286,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.6881282910483485,
+      "n": 2089
+    },
+    "recall@500_exact": {
+      "mean": 0.7719612551373782,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7556717877955664,
+      "n": 2089
+    }
+  },
+  "git_commit": "bd11f70",
+  "created": "2026-09-24T01:17:02+00:00"
+}

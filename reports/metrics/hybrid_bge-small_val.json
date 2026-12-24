@@ -1,0 +1,42 @@
+{
+  "name": "hybrid_bge-small_val",
+  "split": "val",
+  "config": {
+    "stage": "hybrid",
+    "model": "bge-small",
+    "rrf_k": 60,
+    "dense_weight": 1.0
+  },
+  "results": {
+    "recall@100": {
+      "mean": 0.4896619453976293,
+      "n": 2089
+    },
+    "recall@500": {
+      "mean": 0.6755652080843197,
+      "n": 2089
+    },
+    "recall@1000": {
+      "mean": 0.736811214048372,
+      "n": 2089
+    },
+    "ndcg@10": {
+      "mean": 0.3111141605119923,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.6851124940162757,
+      "n": 2089
+    },
+    "recall@500_exact": {
+      "mean": 0.7513689307423602,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7331331344600266,
+      "n": 2089
+    }
+  },
+  "git_commit": "bd11f70",
+  "created": "2026-09-24T01:16:23+00:00"
+}
