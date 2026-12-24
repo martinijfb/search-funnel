@@ -1,0 +1,41 @@
+{
+  "name": "dense_bge-small-ft60_val",
+  "split": "val",
+  "config": {
+    "stage": "dense",
+    "model": "bge-small-ft60",
+    "ef_search": 1000
+  },
+  "results": {
+    "recall@100": {
+      "mean": 0.45114667787131607,
+      "n": 2089
+    },
+    "recall@500": {
+      "mean": 0.6479630802806156,
+      "n": 2089
+    },
+    "recall@1000": {
+      "mean": 0.721381841683299,
+      "n": 2089
+    },
+    "ndcg@10": {
+      "mean": 0.2908237695575851,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.7206318812829106,
+      "n": 2089
+    },
+    "recall@500_exact": {
+      "mean": 0.712809848132025,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7329165542847179,
+      "n": 2089
+    }
+  },
+  "git_commit": "a556dbe",
+  "created": "2026-12-24T16:41:12+00:00"
+}

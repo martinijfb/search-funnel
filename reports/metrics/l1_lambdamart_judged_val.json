@@ -1,0 +1,61 @@
+{
+  "name": "l1_lambdamart_judged_val",
+  "split": "val",
+  "config": {
+    "stage": "l1",
+    "objective": "lambdamart",
+    "unjudged": "judged",
+    "seed": 42,
+    "trees": 151,
+    "gains": {
+      "E": 3,
+      "S": 2,
+      "C": 1,
+      "I": 0
+    },
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 63,
+      "min_data_in_leaf": 100,
+      "feature_fraction": 0.8,
+      "bagging_fraction": 0.8,
+      "bagging_freq": 1,
+      "seed": 42,
+      "deterministic": true,
+      "force_row_wise": true,
+      "verbosity": -1
+    }
+  },
+  "results": {
+    "ndcg@10": {
+      "mean": 0.3204064399318842,
+      "n": 2089
+    },
+    "ndcg@50": {
+      "mean": 0.3586258924348948,
+      "n": 2089
+    },
+    "mrr@10": {
+      "mean": 0.555818269544933,
+      "n": 2089
+    },
+    "recall@50": {
+      "mean": 0.367196581351946,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.7023456199138344,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.736319206197963,
+      "n": 2089
+    },
+    "mrr@10_exact": {
+      "mean": 0.4940897900567599,
+      "n": 2089
+    }
+  },
+  "git_commit": "a556dbe",
+  "created": "2026-12-24T16:48:26+00:00"
+}

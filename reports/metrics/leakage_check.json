@@ -1,0 +1,77 @@
+{
+  "name": "leakage_check",
+  "split": "train+val",
+  "config": {
+    "metric": "recall@500 (exact search)",
+    "n_queries": {
+      "encoder": 7500,
+      "ltr": 7429,
+      "val": 2089
+    },
+    "seed": 0
+  },
+  "results": [
+    {
+      "model": "bge-small-ft",
+      "fine-tuned on": "all of train",
+      "query set": "encoder",
+      "seen in fine-tuning": "yes",
+      "base": 0.6145196412478755,
+      "fine-tuned": 0.6759549654587996,
+      "gain": 0.06143532421092412,
+      "gain minus val gain": "+0.0243 [+0.0166, +0.0322]"
+    },
+    {
+      "model": "bge-small-ft",
+      "fine-tuned on": "all of train",
+      "query set": "ltr",
+      "seen in fine-tuning": "yes",
+      "base": 0.6191852429770665,
+      "fine-tuned": 0.6790110726313046,
+      "gain": 0.05982582965423806,
+      "gain minus val gain": "+0.0227 [+0.0151, +0.0304]"
+    },
+    {
+      "model": "bge-small-ft",
+      "fine-tuned on": "all of train",
+      "query set": "val",
+      "seen in fine-tuning": "no",
+      "base": 0.621280829137351,
+      "fine-tuned": 0.6583885464486886,
+      "gain": 0.03710771731133751,
+      "gain minus val gain": "-"
+    },
+    {
+      "model": "bge-small-ft60",
+      "fine-tuned on": "encoder part only",
+      "query set": "encoder",
+      "seen in fine-tuning": "yes",
+      "base": 0.6145196412478755,
+      "fine-tuned": 0.6702157622947712,
+      "gain": 0.055696121046895725,
+      "gain minus val gain": "+0.0253 [+0.0177, +0.0331]"
+    },
+    {
+      "model": "bge-small-ft60",
+      "fine-tuned on": "encoder part only",
+      "query set": "ltr",
+      "seen in fine-tuning": "no",
+      "base": 0.6191852429770665,
+      "fine-tuned": 0.6592158531482212,
+      "gain": 0.040030610171154654,
+      "gain minus val gain": "+0.0096 [+0.0021, +0.0171]"
+    },
+    {
+      "model": "bge-small-ft60",
+      "fine-tuned on": "encoder part only",
+      "query set": "val",
+      "seen in fine-tuning": "no",
+      "base": 0.621280829137351,
+      "fine-tuned": 0.6517243030481021,
+      "gain": 0.030443473910751095,
+      "gain minus val gain": "-"
+    }
+  ],
+  "git_commit": "a556dbe",
+  "created": "2026-12-24T16:49:53+00:00"
+}

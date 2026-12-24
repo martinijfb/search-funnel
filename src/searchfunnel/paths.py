@@ -8,5 +8,7 @@ RAW = DATA / "raw"
 PROCESSED = DATA / "processed"
 ARTIFACTS = ROOT / "artifacts"
 RUNS = ROOT / "runs"
+CONFIGS = ROOT / "configs"
+LTR = ARTIFACTS / "ltr"  # candidate lists, feature tables and ranker models
 REPORTS = ROOT / "reports"
 METRICS = REPORTS / "metrics"

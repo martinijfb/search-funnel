@@ -1,0 +1,25 @@
+{
+  "name": "l1_latency_val",
+  "split": "val",
+  "config": {
+    "system": "lambdamart_zero",
+    "candidates": 500,
+    "threads": 1
+  },
+  "results": {
+    "features": {
+      "p50": 5.031582899391651,
+      "p95": 6.869181198999286
+    },
+    "scoring": {
+      "p50": 4.80493763461709,
+      "p95": 5.34365251660347
+    },
+    "total": {
+      "p50": 9.827916976064444,
+      "p95": 11.742256302386524
+    }
+  },
+  "git_commit": "a556dbe",
+  "created": "2026-12-24T16:50:02+00:00"
+}

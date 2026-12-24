@@ -1,0 +1,61 @@
+{
+  "name": "l1_pointwise_zero_val",
+  "split": "val",
+  "config": {
+    "stage": "l1",
+    "objective": "pointwise",
+    "unjudged": "zero",
+    "seed": 42,
+    "trees": 289,
+    "gains": {
+      "E": 3,
+      "S": 2,
+      "C": 1,
+      "I": 0
+    },
+    "params": {
+      "learning_rate": 0.05,
+      "num_leaves": 63,
+      "min_data_in_leaf": 100,
+      "feature_fraction": 0.8,
+      "bagging_fraction": 0.8,
+      "bagging_freq": 1,
+      "seed": 42,
+      "deterministic": true,
+      "force_row_wise": true,
+      "verbosity": -1
+    }
+  },
+  "results": {
+    "ndcg@10": {
+      "mean": 0.3513392467544014,
+      "n": 2089
+    },
+    "ndcg@50": {
+      "mean": 0.40519298803556997,
+      "n": 2089
+    },
+    "mrr@10": {
+      "mean": 0.5779652678049039,
+      "n": 2089
+    },
+    "recall@50": {
+      "mean": 0.4327089623131977,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.6500718046912398,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7291253127249362,
+      "n": 2089
+    },
+    "mrr@10_exact": {
+      "mean": 0.5088447043090413,
+      "n": 2089
+    }
+  },
+  "git_commit": "a556dbe",
+  "created": "2026-12-24T16:48:39+00:00"
+}
