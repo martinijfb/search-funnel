@@ -1,5 +1,6 @@
 """torch and faiss must never share a process: both bundle libomp on macOS and segfault.
 
+LightGBM loads a third copy (Homebrew's), so it stays out of the faiss processes too.
 Each check runs in a fresh interpreter so earlier imports in the test session don't count.
 """
 
@@ -10,9 +11,7 @@ import pytest
 
 
 def loaded_after_import(module: str) -> set[str]:
-    code = (
-        f"import sys, {module}; print(' '.join(m for m in ('torch', 'faiss') if m in sys.modules))"
-    )
+    code = f"import sys, {module}; print(*({{'torch', 'faiss', 'lightgbm'}} & set(sys.modules)))"
     out = subprocess.run([sys.executable, "-c", code], capture_output=True, text=True, check=True)
     return set(out.stdout.split())
 
@@ -23,6 +22,11 @@ def loaded_after_import(module: str) -> set[str]:
         ("searchfunnel.retrieval.dense", {"torch", "faiss"}),  # both lazy
         ("searchfunnel.retrieval.eval_dense", {"torch"}),  # faiss process
         ("searchfunnel.training.biencoder", {"faiss"}),  # torch process
+        ("searchfunnel.retrieval.candidates", {"torch", "lightgbm"}),  # faiss process
+        ("searchfunnel.training.leakage_check", {"faiss", "lightgbm"}),
+        ("searchfunnel.features.build", {"torch", "faiss", "lightgbm"}),
+        ("searchfunnel.ranking.ablate", {"torch", "faiss"}),  # imports every ranking module
+        ("searchfunnel.features.extract", {"torch", "faiss", "lightgbm"}),  # used by all
     ],
 )
 def test_torch_and_faiss_stay_apart(module, forbidden):

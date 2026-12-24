@@ -11,6 +11,7 @@ dependencies = [
     "bm25s>=0.3.11",
     "datasets>=5.0.1",
     "faiss-cpu>=1.15.1",
+    "lightgbm>=4.7.0",
     "numpy>=2.5.3",
     "pandas>=3.0.6",
     "pyarrow>=25.0.1",

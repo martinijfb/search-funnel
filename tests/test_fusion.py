@@ -1,5 +1,8 @@
+import numpy as np
 import pytest
 
+from searchfunnel.eval.trec import ranked
+from searchfunnel.retrieval.candidates import fuse_ranks, top
 from searchfunnel.retrieval.fusion import rrf, union
 
 BM25 = {"q": {"a": 12.0, "b": 9.0, "c": 3.0}}  # ranks a=1 b=2 c=3
@@ -28,3 +31,16 @@ def test_rrf_weights_and_depth():
 def test_union():
     u = union([BM25, DENSE], depth=2)["q"]
     assert set(u) == {"a", "b", "c", "d"}
+
+
+def test_array_rrf_matches_dict_rrf():
+    """candidates.py fuses rank arrays; it must order docs exactly like `rrf`."""
+    ids = np.array([f"d{i:03d}" for i in np.random.default_rng(1).permutation(300)])
+    id_order = np.argsort(np.argsort(ids))
+    rng = np.random.default_rng(2)
+    a, b = rng.choice(300, 80, replace=False), rng.choice(300, 120, replace=False)
+    runs = [{"q": {ids[r]: -float(i) for i, r in enumerate(x)}} for x in (a, b)]
+    for k, w in [(10, 0.5), (200, 1.5), (60, 1.0)]:
+        expected = ranked(rrf(runs, k=k, weights=[1.0, w])["q"])[:50]
+        rows, ra, rb = fuse_ranks(a, b)
+        assert ids[rows[top(rows, ra, rb, id_order, k, w, 50)]].tolist() == expected

@@ -1,0 +1,6 @@
+{
+  "model": "bge-small-ft60",
+  "rrf_k": 100,
+  "dense_weight": 1.5,
+  "val_recall@500": 0.6993750869497507
+}

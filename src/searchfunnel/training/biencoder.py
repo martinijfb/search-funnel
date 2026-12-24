@@ -14,24 +14,33 @@ Training data (train split only; val is for model selection, test is untouched):
      FN_MARGIN x sim(query, positive): it may be an unlabelled relevant product
      (false negative), and training against it would teach the wrong thing.
 
-Run: uv run python -m searchfunnel.training.biencoder
-Saves artifacts/models/bge-small-ft.
+Run: uv run python -m searchfunnel.training.biencoder [encoder|all]
+- encoder (default): the 60% "encoder" part of train -> artifacts/models/bge-small-ft60.
+  This is the model the funnel uses; the other 40% stays unseen for LTR training.
+- all: every train query -> artifacts/models/bge-small-ft (the Phase 2 result).
 """
 
 import random
+import sys
 import time
 
 import numpy as np
 import pandas as pd
 import torch
 
-from searchfunnel.data.esci import load_judgements, load_products, load_qrels, load_queries
+from searchfunnel.data.esci import (
+    load_judgements,
+    load_products,
+    load_qrels,
+    load_queries,
+    load_train_part,
+)
 from searchfunnel.eval.trec import ranked, read_run
 from searchfunnel.paths import ARTIFACTS, RUNS
 from searchfunnel.retrieval.dense import DENSE_DIR, MODELS, doc_texts, encode, load_model
 
 BASE = "bge-small"
-OUT = ARTIFACTS / "models" / f"{BASE}-ft"
+OUT_KEY = {"encoder": f"{BASE}-ft60", "all": f"{BASE}-ft"}
 SEED = 42
 MAX_POS = 4
 MINE_FROM, MINE_TO = 20, 200
@@ -42,11 +51,13 @@ EPOCHS = 1
 LR = 3e-5
 
 
-def build_triplets() -> pd.DataFrame:
+def build_triplets(part: str) -> pd.DataFrame:
     rng = random.Random(SEED)
     spec = MODELS[BASE]
-    queries = load_queries("train").set_index("query_id")["query"]
+    queries = load_queries("train") if part == "all" else load_train_part(part)
+    queries = queries.set_index("query_id")["query"]
     judgements = load_judgements("train")
+    judgements = judgements[judgements.query_id.isin(queries.index)]
     products = load_products(["product_id", "title", "brand", "color", "bullets"])
     row_of = pd.Series(np.arange(len(products)), index=products.product_id)
     texts = doc_texts(products)
@@ -131,7 +142,8 @@ def dev_evaluator(n_queries: int = 500, n_distractors: int = 50_000):
     )
 
 
-def main() -> None:
+def main(part: str = "encoder") -> None:
+    out_key = OUT_KEY[part]
     from transformers import TrainerCallback
 
     class FreeMPSCache(TrainerCallback):
@@ -149,7 +161,7 @@ def main() -> None:
     from sentence_transformers.sentence_transformer import losses
     from sentence_transformers.sentence_transformer.training_args import BatchSamplers
 
-    triplets = build_triplets()
+    triplets = build_triplets(part)
     model = load_model(BASE, attn_implementation="eager")
     evaluator = dev_evaluator()
     before = evaluator(model)
@@ -160,7 +172,7 @@ def main() -> None:
     )
 
     args = SentenceTransformerTrainingArguments(
-        output_dir=str(ARTIFACTS / "checkpoints" / f"{BASE}-ft"),
+        output_dir=str(ARTIFACTS / "checkpoints" / out_key),
         num_train_epochs=EPOCHS,
         per_device_train_batch_size=BATCH,
         learning_rate=LR,
@@ -168,7 +180,7 @@ def main() -> None:
         # a duplicate text in a batch would act as a false in-batch negative
         batch_sampler=BatchSamplers.NO_DUPLICATES,
         eval_strategy="steps",
-        eval_steps=100,
+        eval_steps=200,  # each one encodes ~60k docs; only a monitor, nothing is selected on it
         logging_steps=25,
         save_strategy="no",
         seed=SEED,
@@ -190,9 +202,10 @@ def main() -> None:
     print(
         "dev after:", {k: round(v, 4) for k, v in after.items() if "recall@100" in k or "ndcg" in k}
     )
-    model.save(str(OUT))
-    print(f"saved {OUT}")
+    out = ARTIFACTS / "models" / out_key
+    model.save(str(out))
+    print(f"saved {out}")
 
 
 if __name__ == "__main__":
-    main()
+    main(*sys.argv[1:])

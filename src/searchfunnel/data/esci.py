@@ -9,6 +9,7 @@ Outputs in data/processed/:
   stats.json          counts, checked when the split changes
 """
 
+import hashlib
 import json
 import re
 
@@ -25,6 +26,11 @@ PAPER_GAINS = {"E": 1.0, "S": 0.1, "C": 0.01, "I": 0.0}
 VAL_FRACTION = 0.1
 SEED = 42
 SPLITS = ("train", "val", "test")
+
+# Train queries are divided again: the encoders (bi- and cross-encoder) fine-tune on one part
+# and the LTR models train on the other. An encoder scores the queries it was fine-tuned on
+# too well (see reports/phase3_leakage.md), so LTR must learn from queries it never saw.
+ENCODER_PERCENT = 60
 
 PRODUCT_COLUMNS = {
     "product_id": "product_id",
@@ -126,6 +132,18 @@ def prepare() -> dict:
 def load_queries(split: str | None = None) -> pd.DataFrame:
     q = pd.read_parquet(PROCESSED / "queries.parquet")
     return q if split is None else q[q.split == split].reset_index(drop=True)
+
+
+def train_part(query: str) -> str:
+    """ "encoder" or "ltr". Hashes the normalized text, so row order and seeds don't matter."""
+    h = int(hashlib.sha1(normalize_query(query).encode()).hexdigest()[:8], 16)
+    return "encoder" if h % 100 < ENCODER_PERCENT else "ltr"
+
+
+def load_train_part(part: str) -> pd.DataFrame:
+    assert part in ("encoder", "ltr")
+    q = load_queries("train")
+    return q[q["query"].map(train_part) == part].reset_index(drop=True)
 
 
 def load_judgements(split: str | None = None) -> pd.DataFrame:

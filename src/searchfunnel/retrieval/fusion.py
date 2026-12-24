@@ -5,6 +5,8 @@ Only ranks are used, so BM25 scores (unbounded) and cosines (-1..1) never need t
 put on one scale. A doc missing from a run gets nothing from that run.
 """
 
+import numpy as np
+
 from searchfunnel.eval.trec import Run, ranked
 
 
@@ -21,6 +23,14 @@ def rrf(
     if depth is not None:
         fused = {q: {d: docs[d] for d in ranked(docs)[:depth]} for q, docs in fused.items()}
     return fused
+
+
+def rrf_from_ranks(ranks: list[np.ndarray], k: float, weights: list[float]) -> np.ndarray:
+    """The same score from aligned arrays of 1-based ranks (NaN = not retrieved)."""
+    return sum(
+        np.nan_to_num(w / (k + np.asarray(r, dtype=np.float64)))
+        for r, w in zip(ranks, weights, strict=True)
+    )
 
 
 def union(runs: list[Run], depth: int) -> Run:

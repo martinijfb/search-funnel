@@ -14,6 +14,7 @@ steps are separate commands, and each imports only what it needs:
 """
 
 import json
+import re
 import sys
 import time
 from dataclasses import dataclass
@@ -86,8 +87,8 @@ def load_model(key_or_path: str, attn_implementation: str | None = None):
 
 
 def spec_for(key: str) -> ModelSpec:
-    """Fine-tuned models reuse their base model's prefixes (e.g. 'bge-small-ft')."""
-    return MODELS.get(key) or MODELS[key.removesuffix("-ft")]
+    """Fine-tuned models reuse their base model's prefixes (e.g. 'bge-small-ft60')."""
+    return MODELS.get(key) or MODELS[re.sub(r"-ft\d*$", "", key)]
 
 
 def encode(model, texts: list[str], prefix: str = "", batch_size: int = 256) -> np.ndarray:
@@ -108,7 +109,8 @@ def encode_catalog(model, texts: list[str], out: Path, prefix: str = "", chunk: 
     for start in range(0, len(texts), chunk):
         part = parts_dir / f"{start:08d}.npy"
         if not part.exists():
-            np.save(part, encode(model, texts[start : start + chunk], prefix).astype(np.float16))
+            emb = encode(model, texts[start : start + chunk], prefix, batch_size=128)
+            np.save(part, emb.astype(np.float16))
         done = min(start + chunk, len(texts))
         print(f"  {done:,}/{len(texts):,} ({time.time() - t0:.0f}s)", flush=True)
     emb = np.concatenate([np.load(p) for p in sorted(parts_dir.glob("*.npy"))])
@@ -157,6 +159,8 @@ def cmd_encode(key: str, model_path: str | None = None) -> None:
     products = load_products(["product_id", "title", "brand", "color", "bullets"])
     texts = doc_texts(products)
     model = load_model(model_path or key)
+    if device() == "mps":
+        model.half()  # ~20% faster; cosine to the float32 embeddings is > 0.99999
     print(f"encoding {len(texts):,} products with {key} on {device()}")
     encode_catalog(model, texts, DENSE_DIR / key, prefix=spec_for(key).doc_prefix)
 
@@ -168,6 +172,7 @@ def cmd_queries(key: str, split: str, model_path: str | None = None, n_latency: 
     texts = load_queries(split)["query"].tolist()
     model = load_model(model_path or key)
     prefix = spec_for(key).query_prefix
+    query_path(key, split).parent.mkdir(parents=True, exist_ok=True)
     np.save(query_path(key, split), encode(model, texts, prefix))
     ms = []
     for q in texts[:n_latency]:
