@@ -4,7 +4,7 @@ Product search over 1.2 million Amazon products, built as a funnel: each stage n
 a slower, more accurate one. Every learned stage is trained here and measured on its own. There is
 no text generation; the ranked list is the product.
 
-**[See it live](https://web-seven-zeta-58.vercel.app/)**: follow 195 real queries through every stage
+**[See it live](https://search-funnel.vercel.app/)**: follow 195 real queries through every stage
 and see where good products get lost.
 
 ![The products of one query on their way through the funnel, from 500 candidates to the final top 10](docs/explorer.png)
@@ -89,7 +89,7 @@ part alone; the [Makefile](Makefile) lists them.
 - **The server has no PyTorch and no LightGBM.** Both crash next to FAISS on macOS, so all models run
   in ONNX Runtime. A test checks that live rankings match the offline runs.
 
-The [design page](https://web-seven-zeta-58.vercel.app/design) has the numbers behind these, and what
+The [design page](https://search-funnel.vercel.app/design) has the numbers behind these, and what
 didn't work.
 
 ## Layout
