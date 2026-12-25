@@ -87,6 +87,7 @@ test-runs:   ## every system's run on the test split, from the frozen configs an
 	$(DENSE) queries bge-small test
 	uv run python -m searchfunnel.retrieval.candidates test
 	uv run python -m searchfunnel.retrieval.run_dense bge-small test
+	uv run python -m searchfunnel.retrieval.run_dense bge-small val  # `final val` compares with it
 	uv run python -m searchfunnel.features.build test
 	uv run python -m searchfunnel.ranking.run_ltr l1 test
 	uv run python -m searchfunnel.ranking.l1_lists test
@@ -139,6 +140,7 @@ api:         ## the API alone, on the full catalog (needs the whole pipeline, ~7
 # From the raw dataset to the results tables and the website's data. Many hours; run it on an idle
 # machine. The tuned settings in configs/ are reused; `make bm25` tunes BM25 again.
 reproduce:
+	cd web && pnpm install --frozen-lockfile  # `schema` at the end needs it; fail now, not in 4 hours
 	$(MAKE) data
 	$(MAKE) bm25
 	$(MAKE) dense-bge-small
