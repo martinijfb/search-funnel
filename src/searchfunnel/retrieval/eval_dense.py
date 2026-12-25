@@ -24,12 +24,17 @@ from searchfunnel.eval.report import save_metrics
 from searchfunnel.eval.significance import paired_bootstrap
 from searchfunnel.eval.trec import read_run, write_run
 from searchfunnel.paths import REPORTS, RUNS
-from searchfunnel.retrieval.dense import DENSE_DIR, build_flat, query_path, search
+from searchfunnel.retrieval.dense import (
+    DENSE_DIR,
+    DEPTH,
+    EF_SEARCH,
+    build_flat,
+    query_path,
+    search,
+)
 from searchfunnel.retrieval.fusion import rrf, union
 
 SPLIT = "val"
-DEPTH = 1000
-EF_SEARCH = 1000  # >= DEPTH; at 256, only 72% of the top 1000 matched exact search
 METRICS = ["recall@100", "recall@500", "recall@1000", "ndcg@10", "unjudged@10"]
 RRF_K_GRID = [10, 30, 60, 100, 200, 400]
 RRF_W_GRID = [0.5, 1.0, 1.5, 2.0]  # weight on dense, BM25 fixed at 1

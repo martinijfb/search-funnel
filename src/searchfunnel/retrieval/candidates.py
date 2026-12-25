@@ -33,9 +33,9 @@ from searchfunnel.eval.report import save_metrics
 from searchfunnel.eval.significance import paired_bootstrap
 from searchfunnel.eval.trec import read_run, write_run
 from searchfunnel.paths import CONFIGS, LTR, RUNS
-from searchfunnel.retrieval.dense import DENSE_DIR, query_path
-from searchfunnel.retrieval.eval_dense import DEPTH, EF_SEARCH, RRF_K_GRID, RRF_W_GRID, summarize
-from searchfunnel.retrieval.fusion import rrf_from_ranks
+from searchfunnel.retrieval.dense import DENSE_DIR, DEPTH, EF_SEARCH, query_path
+from searchfunnel.retrieval.eval_dense import RRF_K_GRID, RRF_W_GRID, summarize
+from searchfunnel.retrieval.fusion import fuse_ranks, id_order_of, rrf_from_ranks, top
 
 MODEL = "bge-small-ft60"
 PHASE2_MODEL = "bge-small-ft"
@@ -58,23 +58,6 @@ def bm25_rows(path, qids: list[str], row_of: pd.Series) -> dict[str, np.ndarray]
     return {q: g.to_numpy() for q, g in run.groupby("query_id").row}
 
 
-def fuse_ranks(bm25: np.ndarray, dense: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
-    """(rows, bm25_rank, dense_rank) over the union of two ranked row lists."""
-    rows = np.union1d(bm25, dense)
-    ranks = []
-    for ranked_rows in (bm25, dense):
-        r = np.full(len(rows), np.nan)
-        r[np.searchsorted(rows, ranked_rows)] = np.arange(1, len(ranked_rows) + 1)
-        ranks.append(r)
-    return rows, ranks[0], ranks[1]
-
-
-def top(rows, r_bm25, r_dense, id_order, k: float, w: float, depth: int) -> np.ndarray:
-    """Positions of the best `depth` docs by RRF; ties break on product id, as in `ranked`."""
-    score = rrf_from_ranks([r_bm25, r_dense], k, [1.0, w])
-    return np.lexsort((id_order[rows], -score))[:depth]
-
-
 def tune_rrf(lists: dict, relevant: dict[str, np.ndarray], id_order) -> dict:
     def recall(k, w):
         return np.mean(
@@ -92,8 +75,7 @@ def tune_rrf(lists: dict, relevant: dict[str, np.ndarray], id_order) -> dict:
 def main(splits: list[str]) -> None:
     ids = load_products(["product_id"]).product_id.to_numpy().astype(str)
     row_of = pd.Series(np.arange(len(ids)), index=ids)
-    id_order = np.empty(len(ids), dtype=np.int64)
-    id_order[np.argsort(ids)] = np.arange(len(ids))
+    id_order = id_order_of(ids)
     hnsw = faiss.read_index(str(DENSE_DIR / MODEL / "hnsw.faiss"))
     hnsw.hnsw.efSearch = EF_SEARCH
     LTR.mkdir(parents=True, exist_ok=True)

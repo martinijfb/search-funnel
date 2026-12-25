@@ -1,5 +1,6 @@
 .PHONY: data test lint baselines schema web-build bm25 dense-% dense-eval train-biencoder \
-	leakage ltr ablate l1-lists ce-% l2-eval test-runs latency final
+	leakage ltr ablate l1-lists ce-% l2-eval test-runs latency final serve-models demo-catalog \
+	site-data demo-data demo api reproduce
 
 data:        ## download ESCI + build splits and qrels
 	uv run python -m searchfunnel.data.download
@@ -103,3 +104,56 @@ final:       ## metrics, breakdowns, reports/phase5_final.md (needs test-runs an
 	$(L2) task1 test ce-minilm ce-minilm-lambda
 	uv run python -m searchfunnel.eval.failures test
 	uv run python -m searchfunnel.eval.report_final
+
+# Phase 6. The server needs only the base dependencies (no torch, no LightGBM).
+SERVE = uv run --no-default-groups
+SITE = uv run python -m searchfunnel.export.site_data
+serve-models:  ## convert the four models to ONNX -> artifacts/serve/models
+	uv run python -m searchfunnel.export.onnx_models encoders
+	uv run python -m searchfunnel.export.onnx_models trees
+
+demo-catalog:  ## cut the 200,000-product demo out of the full catalog (needs serve-models)
+	uv run python -m searchfunnel.export.demo_catalog select
+	uv run python scripts/publish_artifacts.py manifest
+
+site-data: schema  ## everything the website shows, and the README's results table
+	$(SITE) queries
+	$(SITE) tables
+
+demo-data:   ## download the demo files, build their indexes (skips what is already there)
+	$(SERVE) python scripts/fetch_artifacts.py
+	$(SERVE) python -m searchfunnel.export.demo_catalog index
+
+API_PORT = 8000
+demo: demo-data  ## live search on this machine: API + website at http://localhost:3000
+	cd web && pnpm install --frozen-lockfile
+	@$(SERVE) uvicorn searchfunnel.serve.app:app --port $(API_PORT) --log-level warning & api=$$!; \
+	trap 'kill $$api 2>/dev/null' EXIT INT TERM; \
+	until curl -sf http://localhost:$(API_PORT)/health >/dev/null; do \
+		kill -0 $$api 2>/dev/null || { echo "the API stopped, see above"; exit 1; }; sleep 0.5; done; \
+	cd web && NEXT_PUBLIC_SEARCH_API_URL=http://localhost:$(API_PORT) pnpm dev
+
+api:         ## the API alone, on the full catalog (needs the whole pipeline, ~7 GB of memory)
+	SEARCH_CATALOG=full $(SERVE) uvicorn searchfunnel.serve.app:app --port $(API_PORT)
+
+# From the raw dataset to the results tables and the website's data. Many hours; run it on an idle
+# machine. The tuned settings in configs/ are reused; `make bm25` tunes BM25 again.
+reproduce:
+	$(MAKE) data
+	$(MAKE) bm25
+	$(MAKE) dense-bge-small
+	$(MAKE) train-biencoder
+	$(MAKE) dense-bge-small-ft60 MODEL_PATH=artifacts/models/bge-small-ft60
+	$(MAKE) ltr
+	$(MAKE) ablate
+	$(MAKE) l1-lists
+	$(MAKE) ce-lambda
+	$(MAKE) ce-bce
+	$(MAKE) ce-bce-top50
+	$(MAKE) ce-bce-mixed
+	$(MAKE) l2-eval
+	$(MAKE) test-runs
+	$(MAKE) latency
+	$(MAKE) final
+	$(MAKE) serve-models
+	$(MAKE) site-data

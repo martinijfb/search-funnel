@@ -1,0 +1,2927 @@
+[
+ {
+  "id": "21990",
+  "query": "camiseta para el agua con capucha",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": "Query in another language"
+ },
+ {
+  "id": "48505",
+  "query": "halitosis treatment",
+  "words": "1-2",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2932,
+   "dense": 0.2932,
+   "hybrid": 0.2932,
+   "l1": 0.2932,
+   "l2": 0.2932
+  },
+  "failure": "Rare word buried in the details"
+ },
+ {
+  "id": "82444",
+  "query": "portable foot tube",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.1786,
+   "l1": 0.1171,
+   "l2": 0.0911
+  },
+  "failure": "Unclear query, broad labels"
+ },
+ {
+  "id": "58050",
+  "query": "kids toys $5 or less",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": "Needs data the catalog doesn't have"
+ },
+ {
+  "id": "1021",
+  "query": "1.75 leather belts without buckles",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.2514,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.2145,
+   "l2": 0.1491
+  },
+  "failure": "Exclusion ignored"
+ },
+ {
+  "id": "81711",
+  "query": "pointed coffee filters",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0378,
+   "dense": 0.1868,
+   "hybrid": 0.0811,
+   "l1": 0.209,
+   "l2": 0.0937
+  },
+  "failure": "Synonym, and labels that disagree"
+ },
+ {
+  "id": "14910",
+  "query": "benchmade pocket knife replacement screws",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0628,
+   "hybrid": 0.0599,
+   "l1": 0.0,
+   "l2": 0.0132
+  },
+  "failure": "Brand beats product type"
+ },
+ {
+  "id": "52415",
+  "query": "i love you cards for her",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 1.0,
+   "dense": 0.0,
+   "hybrid": 0.4307,
+   "l1": 0.5,
+   "l2": 0.5
+  },
+  "failure": "Too few labels"
+ },
+ {
+  "id": "58002",
+  "query": "kids sleep gummies without melatonin",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.2784,
+   "dense": 0.4803,
+   "hybrid": 0.3028,
+   "l1": 0.4631,
+   "l2": 0.4904
+  },
+  "failure": "Exclusion ignored"
+ },
+ {
+  "id": "91397",
+  "query": "seat cushion not memory foam",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0514,
+   "dense": 0.1547,
+   "hybrid": 0.1892,
+   "l1": 0.155,
+   "l2": 0.128
+  },
+  "failure": "Exclusion ignored"
+ },
+ {
+  "id": "95644",
+  "query": "soclean 2 cartridge filter kit",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.9439,
+   "dense": 0.6367,
+   "hybrid": 0.6367,
+   "l1": 0.6367,
+   "l2": 0.6367
+  },
+  "failure": "Too few labels"
+ },
+ {
+  "id": "45211",
+  "query": "gift not included batteries",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.6653,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.4226,
+   "l2": 0.1357
+  },
+  "failure": "Matched the phrase, not the meaning"
+ },
+ {
+  "id": "4413",
+  "query": "4moms pack and play",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.6171,
+   "dense": 0.0,
+   "hybrid": 0.1363,
+   "l1": 0.2835,
+   "l2": 0.3135
+  },
+  "failure": "Similar words, different product"
+ },
+ {
+  "id": "100812",
+  "query": "task chairs without arms 300 lb",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0663,
+   "dense": 0.3594,
+   "hybrid": 0.2832,
+   "l1": 0.4249,
+   "l2": 0.3102
+  },
+  "failure": "Missing labels"
+ },
+ {
+  "id": "64792",
+  "query": "magic chef mini fridge without freezer",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.4661,
+   "dense": 0.3535,
+   "hybrid": 0.4401,
+   "l1": 0.5205,
+   "l2": 0.4497
+  },
+  "failure": "Exclusion ignored, and hidden by the labels"
+ },
+ {
+  "id": "65931",
+  "query": "marscom patch",
+  "words": "1-2",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "87673",
+  "query": "rihanna rebel fleur perfume",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.8784,
+   "dense": 0.8992,
+   "hybrid": 0.9118,
+   "l1": 0.913,
+   "l2": 0.9331
+  },
+  "failure": null
+ },
+ {
+  "id": "71997",
+  "query": "nacked 3 eye shadow palet",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "73494",
+  "query": "nike airmax97 men white",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.2401,
+   "hybrid": 0.1636,
+   "l1": 0.2401,
+   "l2": 0.1994
+  },
+  "failure": null
+ },
+ {
+  "id": "72842",
+  "query": "nerdy charging bsnk",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2201,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.2201,
+   "l2": 0.2201
+  },
+  "failure": null
+ },
+ {
+  "id": "85063",
+  "query": "quicksilver boys snow pants",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.2017,
+   "hybrid": 0.209,
+   "l1": 0.253,
+   "l2": 0.327
+  },
+  "failure": null
+ },
+ {
+  "id": "64212",
+  "query": "lumi spa - nu skin",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "behavioral",
+  "ndcg": {
+   "bm25": 0.2343,
+   "dense": 0.39,
+   "hybrid": 0.4373,
+   "l1": 0.3501,
+   "l2": 0.3666
+  },
+  "failure": null
+ },
+ {
+  "id": "63816",
+  "query": "louisianne caffeine free tea bags",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0363,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "45745",
+  "query": "girls zero exposure winter coat",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1538,
+   "dense": 0.3149,
+   "hybrid": 0.3009,
+   "l1": 0.2586,
+   "l2": 0.3756
+  },
+  "failure": null
+ },
+ {
+  "id": "115506",
+  "query": "zapatos mujer originales",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "96019",
+  "query": "sonic plush toys amy",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5736,
+   "dense": 0.6219,
+   "hybrid": 0.6257,
+   "l1": 0.6313,
+   "l2": 0.6282
+  },
+  "failure": null
+ },
+ {
+  "id": "30248",
+  "query": "crocs rock band",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.1074,
+   "hybrid": 0.1074,
+   "l1": 0.0851,
+   "l2": 0.0658
+  },
+  "failure": null
+ },
+ {
+  "id": "1710",
+  "query": "11 promax phone case without screen otterbox",
+  "words": "7+",
+  "fullMatches": "0",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "511",
+  "query": "035 super clamp without stud, includes 035wdg wedge",
+  "words": "7+",
+  "fullMatches": "0",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.4616,
+   "dense": 0.5163,
+   "hybrid": 0.5243,
+   "l1": 0.5243,
+   "l2": 0.5292
+  },
+  "failure": null
+ },
+ {
+  "id": "69766",
+  "query": "miskets snacks",
+  "words": "1-2",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "76518",
+  "query": "outdoor ash pale with lid",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.4466,
+   "dense": 0.2607,
+   "hybrid": 0.3804,
+   "l1": 0.3248,
+   "l2": 0.1918
+  },
+  "failure": null
+ },
+ {
+  "id": "975",
+  "query": "1.25 drain popper without overflow",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.1389,
+   "hybrid": 0.0,
+   "l1": 0.0663,
+   "l2": 0.0636
+  },
+  "failure": null
+ },
+ {
+  "id": "94459",
+  "query": "slimm plug power strip",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "58389",
+  "query": "kingsize bed frams",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "79351",
+  "query": "petzl escalada",
+  "words": "1-2",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3194,
+   "dense": 0.2236,
+   "hybrid": 0.3023,
+   "l1": 0.2897,
+   "l2": 0.3355
+  },
+  "failure": null
+ },
+ {
+  "id": "5710",
+  "query": "I would just like to have a jacket with pockets, and is light and plain looking; no flashy colors.",
+  "words": "7+",
+  "fullMatches": "0",
+  "source": "nlqec",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "113343",
+  "query": "womens thielen",
+  "words": "1-2",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5822,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.7213,
+   "l2": 0.7058
+  },
+  "failure": null
+ },
+ {
+  "id": "50387",
+  "query": "hi hand stmbol sticker",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1019,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.1019,
+   "l2": 0.0509
+  },
+  "failure": null
+ },
+ {
+  "id": "6974",
+  "query": "adult thomas the train shirt",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3502,
+   "dense": 0.8138,
+   "hybrid": 0.4353,
+   "l1": 0.6705,
+   "l2": 0.6746
+  },
+  "failure": null
+ },
+ {
+  "id": "21858",
+  "query": "camelbak bite vavle kids",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.4968,
+   "dense": 0.3616,
+   "hybrid": 0.4917,
+   "l1": 0.6171,
+   "l2": 0.3753
+  },
+  "failure": null
+ },
+ {
+  "id": "79479",
+  "query": "pho,edit",
+  "words": "1-2",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.1642,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "5638",
+  "query": "Big screen, lightweight, high memory, fast start up, most recent processor",
+  "words": "7+",
+  "fullMatches": "0",
+  "source": "nlqec",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "83234",
+  "query": "prettycare eye dropper white bottle",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1737,
+   "dense": 0.2923,
+   "hybrid": 0.2606,
+   "l1": 0.2753,
+   "l2": 0.2753
+  },
+  "failure": null
+ },
+ {
+  "id": "38036",
+  "query": "escrima cold steel",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.4268,
+   "dense": 0.1246,
+   "hybrid": 0.1804,
+   "l1": 0.3773,
+   "l2": 0.337
+  },
+  "failure": null
+ },
+ {
+  "id": "45773",
+  "query": "gixtri",
+  "words": "1-2",
+  "fullMatches": "0",
+  "source": "behavioral",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "74805",
+  "query": "nutri bullet pro plus",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0492,
+   "dense": 0.3189,
+   "hybrid": 0.1388,
+   "l1": 0.0733,
+   "l2": 0.0851
+  },
+  "failure": null
+ },
+ {
+  "id": "46244",
+  "query": "god gave us you book",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "behavioral",
+  "ndcg": {
+   "bm25": 0.7013,
+   "dense": 0.5,
+   "hybrid": 0.7005,
+   "l1": 0.681,
+   "l2": 0.6602
+  },
+  "failure": null
+ },
+ {
+  "id": "49455",
+  "query": "hatsune miku outfit",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0884,
+   "dense": 0.2892,
+   "hybrid": 0.3392,
+   "l1": 0.2202,
+   "l2": 0.2202
+  },
+  "failure": null
+ },
+ {
+  "id": "113980",
+  "query": "wrangler briefs",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1825,
+   "dense": 0.0,
+   "hybrid": 0.0549,
+   "l1": 0.1825,
+   "l2": 0.1825
+  },
+  "failure": null
+ },
+ {
+  "id": "62968",
+  "query": "little live pets mouse toy",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.8988,
+   "dense": 0.7607,
+   "hybrid": 0.8616,
+   "l1": 0.8968,
+   "l2": 0.9291
+  },
+  "failure": null
+ },
+ {
+  "id": "9388",
+  "query": "anthem book ayn rand",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5929,
+   "dense": 0.5382,
+   "hybrid": 0.5288,
+   "l1": 0.5258,
+   "l2": 0.545
+  },
+  "failure": null
+ },
+ {
+  "id": "30576",
+  "query": "cubre bocas con diseño",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3168,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.3168,
+   "l2": 0.1867
+  },
+  "failure": null
+ },
+ {
+  "id": "88978",
+  "query": "rubbermaid action packer",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.359,
+   "dense": 0.6215,
+   "hybrid": 0.6683,
+   "l1": 0.7191,
+   "l2": 0.7538
+  },
+  "failure": null
+ },
+ {
+  "id": "92196",
+  "query": "shakeology",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0492
+  },
+  "failure": null
+ },
+ {
+  "id": "81882",
+  "query": "poldark season 5",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5065,
+   "dense": 0.5798,
+   "hybrid": 0.5798,
+   "l1": 0.5065,
+   "l2": 0.5798
+  },
+  "failure": null
+ },
+ {
+  "id": "91612",
+  "query": "self cleaner magic mop",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0314,
+   "dense": 0.0,
+   "hybrid": 0.1166,
+   "l1": 0.0835,
+   "l2": 0.0932
+  },
+  "failure": null
+ },
+ {
+  "id": "91268",
+  "query": "sds core bits for concrete drilling",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2431,
+   "dense": 0.0298,
+   "hybrid": 0.11,
+   "l1": 0.2515,
+   "l2": 0.4666
+  },
+  "failure": null
+ },
+ {
+  "id": "114993",
+  "query": "yinlong lithium battery",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3635,
+   "dense": 0.3312,
+   "hybrid": 0.3744,
+   "l1": 0.3312,
+   "l2": 0.3685
+  },
+  "failure": null
+ },
+ {
+  "id": "3179",
+  "query": "28th birthday decorations for men",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.8087,
+   "dense": 0.4131,
+   "hybrid": 0.5677,
+   "l1": 0.7006,
+   "l2": 0.7015
+  },
+  "failure": null
+ },
+ {
+  "id": "25329",
+  "query": "chery brown",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "5533",
+  "query": "941m mercury",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.6131,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.6131,
+   "l2": 0.6131
+  },
+  "failure": null
+ },
+ {
+  "id": "97734",
+  "query": "starbucks sippy cups for baby",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1066,
+   "dense": 0.1128,
+   "hybrid": 0.1531,
+   "l1": 0.1878,
+   "l2": 0.2439
+  },
+  "failure": null
+ },
+ {
+  "id": "77173",
+  "query": "padmate",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.6733,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.6733,
+   "l2": 0.6733
+  },
+  "failure": null
+ },
+ {
+  "id": "89218",
+  "query": "russian military boots",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5044,
+   "dense": 0.5895,
+   "hybrid": 0.5895,
+   "l1": 0.5895,
+   "l2": 0.7038
+  },
+  "failure": null
+ },
+ {
+  "id": "45047",
+  "query": "gftcb220",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5153,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.5153,
+   "l2": 0.5153
+  },
+  "failure": null
+ },
+ {
+  "id": "74391",
+  "query": "norum",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "42352",
+  "query": "fr cargo work pants for men",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2484,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0718,
+   "l2": 0.1567
+  },
+  "failure": null
+ },
+ {
+  "id": "7126",
+  "query": "afx slot car race track sets",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.838,
+   "dense": 0.7049,
+   "hybrid": 0.7435,
+   "l1": 0.8487,
+   "l2": 0.9586
+  },
+  "failure": null
+ },
+ {
+  "id": "74654",
+  "query": "nugo dark chocolate pretzel with sea salt",
+  "words": "7+",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.6706,
+   "dense": 0.7496,
+   "hybrid": 0.7428,
+   "l1": 0.7338,
+   "l2": 0.7557
+  },
+  "failure": null
+ },
+ {
+  "id": "69347",
+  "query": "mini chem sticks",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0851,
+   "hybrid": 0.0,
+   "l1": 0.1389,
+   "l2": 0.2489
+  },
+  "failure": null
+ },
+ {
+  "id": "41399",
+  "query": "floor pouf ivory",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.8045,
+   "dense": 0.5851,
+   "hybrid": 0.6571,
+   "l1": 0.7528,
+   "l2": 0.6868
+  },
+  "failure": null
+ },
+ {
+  "id": "78005",
+  "query": "pastel ipod case",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1354,
+   "dense": 0.0,
+   "hybrid": 0.0482,
+   "l1": 0.0,
+   "l2": 0.0427
+  },
+  "failure": null
+ },
+ {
+  "id": "84333",
+  "query": "punsher",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2484,
+   "dense": 0.107,
+   "hybrid": 0.2484,
+   "l1": 0.2484,
+   "l2": 0.2484
+  },
+  "failure": null
+ },
+ {
+  "id": "19617",
+  "query": "breaking bad season 1&2",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.8238,
+   "dense": 0.974,
+   "hybrid": 0.974,
+   "l1": 0.887,
+   "l2": 0.8238
+  },
+  "failure": null
+ },
+ {
+  "id": "46228",
+  "query": "goalkeeper net",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2201,
+   "dense": 0.4537,
+   "hybrid": 0.2863,
+   "l1": 0.6173,
+   "l2": 0.6489
+  },
+  "failure": null
+ },
+ {
+  "id": "17003",
+  "query": "blade blade metal fusion",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2985,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.2097,
+   "l2": 0.2046
+  },
+  "failure": null
+ },
+ {
+  "id": "104185",
+  "query": "top gun book",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.4243,
+   "dense": 0.3132,
+   "hybrid": 0.3378,
+   "l1": 0.5895,
+   "l2": 0.5897
+  },
+  "failure": null
+ },
+ {
+  "id": "1049",
+  "query": "1/2 durable sink hose without connectors",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.1378,
+   "dense": 0.0,
+   "hybrid": 0.0904,
+   "l1": 0.1514,
+   "l2": 0.0459
+  },
+  "failure": null
+ },
+ {
+  "id": "43731",
+  "query": "fz200",
+  "words": "1-2",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5483,
+   "dense": 0.199,
+   "hybrid": 0.462,
+   "l1": 0.7079,
+   "l2": 0.6421
+  },
+  "failure": null
+ },
+ {
+  "id": "1601",
+  "query": "10ml roller bottle without roller ball",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.401,
+   "dense": 0.3095,
+   "hybrid": 0.3616,
+   "l1": 0.6664,
+   "l2": 0.6402
+  },
+  "failure": null
+ },
+ {
+  "id": "78397",
+  "query": "pea not cups",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "31680",
+  "query": "dating is not for marriage",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.4555,
+   "dense": 0.4555,
+   "hybrid": 0.4555,
+   "l1": 0.4555,
+   "l2": 0.4555
+  },
+  "failure": null
+ },
+ {
+  "id": "39832",
+  "query": "fear on dvd",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.4274,
+   "dense": 0.4269,
+   "hybrid": 0.4773,
+   "l1": 0.452,
+   "l2": 0.4884
+  },
+  "failure": null
+ },
+ {
+  "id": "30202",
+  "query": "crochet hook case without hooks",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.5293,
+   "dense": 0.6236,
+   "hybrid": 0.8086,
+   "l1": 0.6681,
+   "l2": 0.5974
+  },
+  "failure": null
+ },
+ {
+  "id": "64576",
+  "query": "macbook air 13 inch case clear",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5524,
+   "dense": 0.2201,
+   "hybrid": 0.2498,
+   "l1": 0.4687,
+   "l2": 0.5797
+  },
+  "failure": null
+ },
+ {
+  "id": "102192",
+  "query": "the message bible for women",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "behavioral",
+  "ndcg": {
+   "bm25": 0.6329,
+   "dense": 0.7018,
+   "hybrid": 0.7268,
+   "l1": 0.782,
+   "l2": 0.7922
+  },
+  "failure": null
+ },
+ {
+  "id": "93566",
+  "query": "silver tipped light bulbs",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.6942,
+   "dense": 0.4066,
+   "hybrid": 0.5748,
+   "l1": 0.6197,
+   "l2": 0.766
+  },
+  "failure": null
+ },
+ {
+  "id": "4180",
+  "query": "40 watt type b bulb",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.1265,
+   "hybrid": 0.1596,
+   "l1": 0.1089,
+   "l2": 0.1596
+  },
+  "failure": null
+ },
+ {
+  "id": "61309",
+  "query": "lego lord of the rings",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.6409,
+   "dense": 0.4936,
+   "hybrid": 0.5801,
+   "l1": 0.5893,
+   "l2": 0.6098
+  },
+  "failure": null
+ },
+ {
+  "id": "45845",
+  "query": "glass end tables living room set of 2",
+  "words": "7+",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.624,
+   "dense": 0.3473,
+   "hybrid": 0.5145,
+   "l1": 0.565,
+   "l2": 0.6149
+  },
+  "failure": null
+ },
+ {
+  "id": "26301",
+  "query": "cinco de mayo shirt",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.9306,
+   "dense": 0.9621,
+   "hybrid": 1.0,
+   "l1": 1.0,
+   "l2": 1.0
+  },
+  "failure": null
+ },
+ {
+  "id": "83064",
+  "query": "preemie boys clothes",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1799,
+   "dense": 0.1584,
+   "hybrid": 0.2048,
+   "l1": 0.1635,
+   "l2": 0.1635
+  },
+  "failure": null
+ },
+ {
+  "id": "53066",
+  "query": "indoor bbq grill smokeless electric",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3297,
+   "dense": 0.4303,
+   "hybrid": 0.4679,
+   "l1": 0.3281,
+   "l2": 0.3491
+  },
+  "failure": null
+ },
+ {
+  "id": "11974",
+  "query": "baby girl footed pants 3-6 months",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.441,
+   "dense": 0.3855,
+   "hybrid": 0.5223,
+   "l1": 0.5717,
+   "l2": 0.5379
+  },
+  "failure": null
+ },
+ {
+  "id": "44313",
+  "query": "gangster hat",
+  "words": "1-2",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3843,
+   "dense": 0.5321,
+   "hybrid": 0.5573,
+   "l1": 0.5101,
+   "l2": 0.5737
+  },
+  "failure": null
+ },
+ {
+  "id": "44711",
+  "query": "gear shift knobs and boot for manual",
+  "words": "7+",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 1.0,
+   "dense": 0.4414,
+   "hybrid": 0.6969,
+   "l1": 1.0,
+   "l2": 0.876
+  },
+  "failure": null
+ },
+ {
+  "id": "23909",
+  "query": "cat treats without chicken",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0878,
+   "dense": 0.2442,
+   "hybrid": 0.2748,
+   "l1": 0.1299,
+   "l2": 0.1828
+  },
+  "failure": null
+ },
+ {
+  "id": "50068",
+  "query": "hefty bins",
+  "words": "1-2",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1508,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.1419,
+   "l2": 0.18
+  },
+  "failure": null
+ },
+ {
+  "id": "18668",
+  "query": "bose soundbar",
+  "words": "1-2",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3293,
+   "dense": 0.5359,
+   "hybrid": 0.4998,
+   "l1": 0.5195,
+   "l2": 0.5111
+  },
+  "failure": null
+ },
+ {
+  "id": "5289",
+  "query": "8 ply atv tires",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.4014,
+   "dense": 0.1317,
+   "hybrid": 0.1592,
+   "l1": 0.2826,
+   "l2": 0.3667
+  },
+  "failure": null
+ },
+ {
+  "id": "69087",
+  "query": "military games board",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2773,
+   "dense": 0.0984,
+   "hybrid": 0.3426,
+   "l1": 0.3657,
+   "l2": 0.3847
+  },
+  "failure": null
+ },
+ {
+  "id": "115736",
+  "query": "zip up outdoor enclosure",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.1954,
+   "l1": 0.377,
+   "l2": 0.3879
+  },
+  "failure": null
+ },
+ {
+  "id": "73523",
+  "query": "nike cortez mens",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3057,
+   "dense": 0.4415,
+   "hybrid": 0.43,
+   "l1": 0.433,
+   "l2": 0.4385
+  },
+  "failure": null
+ },
+ {
+  "id": "70749",
+  "query": "mosquito porch repellent",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1009,
+   "dense": 0.11,
+   "hybrid": 0.11,
+   "l1": 0.0851,
+   "l2": 0.0851
+  },
+  "failure": null
+ },
+ {
+  "id": "14724",
+  "query": "behavioral investing",
+  "words": "1-2",
+  "fullMatches": "10-99",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.6582,
+   "dense": 0.8229,
+   "hybrid": 0.7174,
+   "l1": 0.8356,
+   "l2": 0.8068
+  },
+  "failure": null
+ },
+ {
+  "id": "85364",
+  "query": "rain flats for women",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0974,
+   "dense": 0.0,
+   "hybrid": 0.0772,
+   "l1": 0.0514,
+   "l2": 0.0665
+  },
+  "failure": null
+ },
+ {
+  "id": "3522",
+  "query": "3/16 allen wrench",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3024,
+   "dense": 0.6644,
+   "hybrid": 0.5004,
+   "l1": 0.6047,
+   "l2": 0.7143
+  },
+  "failure": null
+ },
+ {
+  "id": "68470",
+  "query": "metallic organizer wallet",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.449,
+   "dense": 0.1377,
+   "hybrid": 0.1737,
+   "l1": 0.2753,
+   "l2": 0.3939
+  },
+  "failure": null
+ },
+ {
+  "id": "42164",
+  "query": "forging kit",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0129,
+   "dense": 0.0,
+   "hybrid": 0.0166,
+   "l1": 0.01,
+   "l2": 0.0333
+  },
+  "failure": null
+ },
+ {
+  "id": "66280",
+  "query": "mat games for kids",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.475,
+   "dense": 0.0,
+   "hybrid": 0.3107,
+   "l1": 0.3239,
+   "l2": 0.4099
+  },
+  "failure": null
+ },
+ {
+  "id": "61914",
+  "query": "lg v40 case",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3409,
+   "dense": 0.3948,
+   "hybrid": 0.4035,
+   "l1": 0.4223,
+   "l2": 0.3372
+  },
+  "failure": null
+ },
+ {
+  "id": "5341",
+  "query": "80s kids",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.2529,
+   "hybrid": 0.0979,
+   "l1": 0.0901,
+   "l2": 0.3261
+  },
+  "failure": null
+ },
+ {
+  "id": "16684",
+  "query": "black nike pants",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1682,
+   "dense": 0.326,
+   "hybrid": 0.3996,
+   "l1": 0.4061,
+   "l2": 0.3954
+  },
+  "failure": null
+ },
+ {
+  "id": "19649",
+  "query": "breastfeeding dress",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0716,
+   "hybrid": 0.0,
+   "l1": 0.0687,
+   "l2": 0.0687
+  },
+  "failure": null
+ },
+ {
+  "id": "36967",
+  "query": "elastic bands 1 inch wide",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3746,
+   "dense": 0.0,
+   "hybrid": 0.2681,
+   "l1": 0.3859,
+   "l2": 0.4666
+  },
+  "failure": null
+ },
+ {
+  "id": "82290",
+  "query": "poppies",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0851,
+   "hybrid": 0.0851,
+   "l1": 0.0,
+   "l2": 0.1737
+  },
+  "failure": null
+ },
+ {
+  "id": "11966",
+  "query": "baby girl button down shirt",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.3597,
+   "dense": 0.4537,
+   "hybrid": 0.2489,
+   "l1": 0.4323,
+   "l2": 0.4537
+  },
+  "failure": null
+ },
+ {
+  "id": "59063",
+  "query": "kosher food decorating",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1089,
+   "dense": 0.0,
+   "hybrid": 0.034,
+   "l1": 0.1832,
+   "l2": 0.2413
+  },
+  "failure": null
+ },
+ {
+  "id": "73382",
+  "query": "night air fragrance oil",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.7994,
+   "dense": 0.6489,
+   "hybrid": 0.8104,
+   "l1": 0.7739,
+   "l2": 0.8566
+  },
+  "failure": null
+ },
+ {
+  "id": "21589",
+  "query": "california king blanket",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "103806",
+  "query": "toddler winter dresses",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2369,
+   "dense": 0.2533,
+   "hybrid": 0.338,
+   "l1": 0.2736,
+   "l2": 0.2533
+  },
+  "failure": null
+ },
+ {
+  "id": "83888",
+  "query": "ps3 console",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.11,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "47187",
+  "query": "gray color hair spray",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.2332,
+   "dense": 0.2781,
+   "hybrid": 0.3497,
+   "l1": 0.3183,
+   "l2": 0.2804
+  },
+  "failure": null
+ },
+ {
+  "id": "5108",
+  "query": "7 minute timer",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.3747,
+   "dense": 0.0704,
+   "hybrid": 0.2059,
+   "l1": 0.2614,
+   "l2": 0.2109
+  },
+  "failure": null
+ },
+ {
+  "id": "96555",
+  "query": "spatula tongs silicone",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.445,
+   "dense": 0.1933,
+   "hybrid": 0.4538,
+   "l1": 0.4855,
+   "l2": 0.4787
+  },
+  "failure": null
+ },
+ {
+  "id": "60188",
+  "query": "large zipper cosmetic bag",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1834,
+   "dense": 0.11,
+   "hybrid": 0.2173,
+   "l1": 0.2719,
+   "l2": 0.2083
+  },
+  "failure": null
+ },
+ {
+  "id": "68999",
+  "query": "midway",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.7152,
+   "dense": 0.7404,
+   "hybrid": 0.7327,
+   "l1": 0.7424,
+   "l2": 0.7467
+  },
+  "failure": null
+ },
+ {
+  "id": "82910",
+  "query": "power tool bench",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0851,
+   "dense": 0.0851,
+   "hybrid": 0.0784,
+   "l1": 0.2494,
+   "l2": 0.2369
+  },
+  "failure": null
+ },
+ {
+  "id": "72133",
+  "query": "name tag clip",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5638,
+   "dense": 0.0763,
+   "hybrid": 0.3517,
+   "l1": 0.2579,
+   "l2": 0.317
+  },
+  "failure": null
+ },
+ {
+  "id": "49761",
+  "query": "headphones over ear wired",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0636,
+   "dense": 0.0734,
+   "hybrid": 0.0694,
+   "l1": 0.1428,
+   "l2": 0.1993
+  },
+  "failure": null
+ },
+ {
+  "id": "113517",
+  "query": "wood glass vase",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.7385,
+   "dense": 0.5885,
+   "hybrid": 0.7588,
+   "l1": 0.8735,
+   "l2": 0.9371
+  },
+  "failure": null
+ },
+ {
+  "id": "94170",
+  "query": "skirt overalls for women",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.6582,
+   "dense": 0.1389,
+   "hybrid": 0.4537,
+   "l1": 0.6429,
+   "l2": 0.6118
+  },
+  "failure": null
+ },
+ {
+  "id": "51209",
+  "query": "hoodie backpack",
+  "words": "1-2",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.5957,
+   "dense": 0.6247,
+   "hybrid": 0.6695,
+   "l1": 0.6644,
+   "l2": 0.6666
+  },
+  "failure": null
+ },
+ {
+  "id": "45721",
+  "query": "girls uniform pants",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1892,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0925,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "80143",
+  "query": "pink and blue tshirt women",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0492,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "8620",
+  "query": "amazon tablet",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1447,
+   "dense": 0.0734,
+   "hybrid": 0.1488,
+   "l1": 0.0694,
+   "l2": 0.0636
+  },
+  "failure": null
+ },
+ {
+  "id": "19667",
+  "query": "breathable top plus size",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "92217",
+  "query": "shampoo",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "63986",
+  "query": "lowes",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.2495,
+   "hybrid": 0.2085,
+   "l1": 0.2085,
+   "l2": 0.2188
+  },
+  "failure": null
+ },
+ {
+  "id": "45286",
+  "query": "gifts for teenage boys",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "94664",
+  "query": "small cooler",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "22845",
+  "query": "car seats for car",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "13785",
+  "query": "bathroom storage shelf",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "110913",
+  "query": "whistle",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.4288,
+   "dense": 0.5424,
+   "hybrid": 0.5638,
+   "l1": 0.5638,
+   "l2": 0.5638
+  },
+  "failure": null
+ },
+ {
+  "id": "76536",
+  "query": "outdoor camping table",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1447,
+   "dense": 0.0851,
+   "hybrid": 0.0948,
+   "l1": 0.11,
+   "l2": 0.11
+  },
+  "failure": null
+ },
+ {
+  "id": "9958",
+  "query": "apps",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0105,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "56098",
+  "query": "jogger pants for men",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "94617",
+  "query": "small boxes for gifts",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1068,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0784
+  },
+  "failure": null
+ },
+ {
+  "id": "109888",
+  "query": "water bottle for running",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0341,
+   "dense": 0.0372,
+   "hybrid": 0.0456,
+   "l1": 0.0727,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "57747",
+  "query": "kids clothes 12 years",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "66876",
+  "query": "meditation",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.469,
+   "dense": 0.6208,
+   "hybrid": 0.469,
+   "l1": 0.5232,
+   "l2": 0.469
+  },
+  "failure": null
+ },
+ {
+  "id": "67170",
+  "query": "men formal wear",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "9673",
+  "query": "apple charging case iphone",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1466,
+   "dense": 0.2187,
+   "hybrid": 0.224,
+   "l1": 0.2307,
+   "l2": 0.251
+  },
+  "failure": null
+ },
+ {
+  "id": "54649",
+  "query": "iphone xs max cases",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0734,
+   "dense": 0.2201,
+   "hybrid": 0.2201,
+   "l1": 0.2201,
+   "l2": 0.359
+  },
+  "failure": null
+ },
+ {
+  "id": "90292",
+  "query": "samsung s9",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.1357,
+   "hybrid": 0.142,
+   "l1": 0.0636,
+   "l2": 0.0663
+  },
+  "failure": null
+ },
+ {
+  "id": "43165",
+  "query": "fun pencils",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.2559,
+   "dense": 0.0,
+   "hybrid": 0.1304,
+   "l1": 0.2514,
+   "l2": 0.3241
+  },
+  "failure": null
+ },
+ {
+  "id": "37043",
+  "query": "electric cycle",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0314,
+   "dense": 0.0314,
+   "hybrid": 0.0314,
+   "l1": 0.0314,
+   "l2": 0.0314
+  },
+  "failure": null
+ },
+ {
+  "id": "106692",
+  "query": "under layers for women",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "47358",
+  "query": "green screen",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "72681",
+  "query": "necklace for men",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.1482,
+   "dense": 0.2944,
+   "hybrid": 0.3268,
+   "l1": 0.3665,
+   "l2": 0.3004
+  },
+  "failure": null
+ },
+ {
+  "id": "62262",
+  "query": "light bulb socket",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0352,
+   "dense": 0.2853,
+   "hybrid": 0.1886,
+   "l1": 0.1186,
+   "l2": 0.1676
+  },
+  "failure": null
+ },
+ {
+  "id": "92606",
+  "query": "shipping boxes large",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0663,
+   "hybrid": 0.0314,
+   "l1": 0.0,
+   "l2": 0.0636
+  },
+  "failure": null
+ },
+ {
+  "id": "30455",
+  "query": "crystals",
+  "words": "1-2",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.0314,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0095
+  },
+  "failure": null
+ },
+ {
+  "id": "15085",
+  "query": "best friends girl",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.863,
+   "dense": 0.7599,
+   "hybrid": 0.9149,
+   "l1": 0.9149,
+   "l2": 0.9306
+  },
+  "failure": null
+ },
+ {
+  "id": "97045",
+  "query": "sports water system",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "other",
+  "ndcg": {
+   "bm25": 0.469,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.359,
+   "l2": 0.359
+  },
+  "failure": null
+ },
+ {
+  "id": "60972",
+  "query": "led lights without plug",
+  "words": "3-4",
+  "fullMatches": "1000+",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0948,
+   "dense": 0.0,
+   "hybrid": 0.0851,
+   "l1": 0.2201,
+   "l2": 0.2201
+  },
+  "failure": null
+ },
+ {
+  "id": "87749",
+  "query": "ring light without stand",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.075,
+   "dense": 0.0307,
+   "hybrid": 0.1024,
+   "l1": 0.075,
+   "l2": 0.0394
+  },
+  "failure": null
+ },
+ {
+  "id": "479",
+  "query": "007 james bond the world is not enough",
+  "words": "7+",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.7755,
+   "dense": 0.9337,
+   "hybrid": 0.8733,
+   "l1": 0.797,
+   "l2": 0.8641
+  },
+  "failure": null
+ },
+ {
+  "id": "136",
+  "query": "'i'm tired' 'i'm not tired' tshirts",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0472,
+   "dense": 0.0948,
+   "hybrid": 0.3297,
+   "l1": 0.2609,
+   "l2": 0.2733
+  },
+  "failure": null
+ },
+ {
+  "id": "1162",
+  "query": "10 and 8 yr old. make up without the nieal plush",
+  "words": "7+",
+  "fullMatches": "0",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0663,
+   "l1": 0.1389,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "1736",
+  "query": "11/4 leather belt without buckle",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.3149,
+   "dense": 0.0,
+   "hybrid": 0.0694,
+   "l1": 0.0,
+   "l2": 0.0734
+  },
+  "failure": null
+ },
+ {
+  "id": "3190",
+  "query": "2b or not 2b",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.8007,
+   "dense": 0.785,
+   "hybrid": 0.8007,
+   "l1": 0.8701,
+   "l2": 1.0
+  },
+  "failure": null
+ },
+ {
+  "id": "104084",
+  "query": "too much and not the mood",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.5873,
+   "dense": 0.5873,
+   "hybrid": 0.5873,
+   "l1": 0.5873,
+   "l2": 0.5873
+  },
+  "failure": null
+ },
+ {
+  "id": "33040",
+  "query": "diaper organizer without handles",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.2366,
+   "dense": 0.3934,
+   "hybrid": 0.3344,
+   "l1": 0.2785,
+   "l2": 0.2306
+  },
+  "failure": null
+ },
+ {
+  "id": "1125",
+  "query": "1/4 sheet pan without sides",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.2113,
+   "dense": 0.0365,
+   "hybrid": 0.065,
+   "l1": 0.0587,
+   "l2": 0.0868
+  },
+  "failure": null
+ },
+ {
+  "id": "56728",
+  "query": "justice without trial",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.6247,
+   "dense": 0.6578,
+   "hybrid": 0.7195,
+   "l1": 0.8225,
+   "l2": 0.858
+  },
+  "failure": null
+ },
+ {
+  "id": "28496",
+  "query": "conflict is not abuse",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.4555,
+   "dense": 0.4555,
+   "hybrid": 0.525,
+   "l1": 0.5119,
+   "l2": 0.517
+  },
+  "failure": null
+ },
+ {
+  "id": "861",
+  "query": "1 pint mason jars without words",
+  "words": "5-6",
+  "fullMatches": "0",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.233,
+   "dense": 0.1232,
+   "hybrid": 0.2518,
+   "l1": 0.2032,
+   "l2": 0.217
+  },
+  "failure": null
+ },
+ {
+  "id": "37",
+  "query": "#5 orb to not fitting",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "95980",
+  "query": "something they will not forget",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.6735,
+   "dense": 0.2606,
+   "hybrid": 0.425,
+   "l1": 0.6735,
+   "l2": 0.6735
+  },
+  "failure": null
+ },
+ {
+  "id": "36476",
+  "query": "easieeaters curved utensils right handed without shields",
+  "words": "7+",
+  "fullMatches": "1-9",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.6427,
+   "dense": 0.6402,
+   "hybrid": 0.6391,
+   "l1": 0.7038,
+   "l2": 0.6939
+  },
+  "failure": null
+ },
+ {
+  "id": "101770",
+  "query": "that's not what i meant",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.6321,
+   "dense": 0.7417,
+   "hybrid": 0.7417,
+   "l1": 0.6214,
+   "l2": 0.7421
+  },
+  "failure": null
+ },
+ {
+  "id": "1075",
+  "query": "1/2 pvc coupling without stop",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.2109,
+   "hybrid": 0.0595,
+   "l1": 0.1518,
+   "l2": 0.1396
+  },
+  "failure": null
+ },
+ {
+  "id": "949",
+  "query": "1-1/4” vessel sink drain without overflow",
+  "words": "5-6",
+  "fullMatches": "100-999",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.119,
+   "dense": 0.0784,
+   "hybrid": 0.1389,
+   "l1": 0.2736,
+   "l2": 0.2685
+  },
+  "failure": null
+ },
+ {
+  "id": "40070",
+  "query": "ffp2 mask without valve",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "negations",
+  "ndcg": {
+   "bm25": 0.5033,
+   "dense": 0.4397,
+   "hybrid": 0.4124,
+   "l1": 0.4784,
+   "l2": 0.4883
+  },
+  "failure": null
+ },
+ {
+  "id": "16350",
+  "query": "black bardot long off the shoulder",
+  "words": "5-6",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.3159,
+   "dense": 0.1744,
+   "hybrid": 0.3009,
+   "l1": 0.4019,
+   "l2": 0.4061
+  },
+  "failure": null
+ },
+ {
+  "id": "58160",
+  "query": "kim krans tarot cards",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.0,
+   "hybrid": 0.0,
+   "l1": 0.0427,
+   "l2": 0.0
+  },
+  "failure": null
+ },
+ {
+  "id": "18933",
+  "query": "bounce pro trampoline",
+  "words": "3-4",
+  "fullMatches": "10-99",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.2999,
+   "dense": 0.3223,
+   "hybrid": 0.3273,
+   "l1": 0.3435,
+   "l2": 0.3341
+  },
+  "failure": null
+ },
+ {
+  "id": "46170",
+  "query": "gnc curcumin",
+  "words": "1-2",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.5529,
+   "dense": 0.4908,
+   "hybrid": 0.5576,
+   "l1": 0.6338,
+   "l2": 0.5602
+  },
+  "failure": null
+ },
+ {
+  "id": "61300",
+  "query": "lego halo hunter",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.1797,
+   "dense": 0.2331,
+   "hybrid": 0.1662,
+   "l1": 0.2715,
+   "l2": 0.2776
+  },
+  "failure": null
+ },
+ {
+  "id": "46083",
+  "query": "glow in the dark tee",
+  "words": "5-6",
+  "fullMatches": "10-99",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.4611,
+   "dense": 0.5278,
+   "hybrid": 0.6036,
+   "l1": 0.394,
+   "l2": 0.4011
+  },
+  "failure": null
+ },
+ {
+  "id": "5389",
+  "query": "8mm camcorder tape player",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.5093,
+   "dense": 0.6081,
+   "hybrid": 0.587,
+   "l1": 0.523,
+   "l2": 0.587
+  },
+  "failure": null
+ },
+ {
+  "id": "85601",
+  "query": "raqueta electrica mosquitos",
+  "words": "3-4",
+  "fullMatches": "0",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.0,
+   "dense": 0.8166,
+   "hybrid": 0.326,
+   "l1": 0.6749,
+   "l2": 0.5575
+  },
+  "failure": null
+ },
+ {
+  "id": "68461",
+  "query": "metalic hair bows",
+  "words": "3-4",
+  "fullMatches": "100-999",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.5541,
+   "dense": 0.353,
+   "hybrid": 0.6323,
+   "l1": 0.6708,
+   "l2": 0.7184
+  },
+  "failure": null
+ },
+ {
+  "id": "68995",
+  "query": "midol long lasting relief",
+  "words": "3-4",
+  "fullMatches": "1-9",
+  "source": "parse_pattern",
+  "ndcg": {
+   "bm25": 0.6869,
+   "dense": 0.674,
+   "hybrid": 0.6552,
+   "l1": 0.6915,
+   "l2": 0.6944
+  },
+  "failure": null
+ }
+]

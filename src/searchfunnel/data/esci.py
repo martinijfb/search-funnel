@@ -14,7 +14,6 @@ import json
 import re
 
 import pandas as pd
-from sklearn.model_selection import GroupShuffleSplit
 
 from searchfunnel.eval.trec import Qrels, qrels_from_rows, write_qrels
 from searchfunnel.paths import PROCESSED, RAW
@@ -54,6 +53,8 @@ def add_val_split(queries: pd.DataFrame) -> pd.DataFrame:
     Grouping by text (not only query_id) means "iphone case" and "iPhone case " can't
     land on opposite sides of the train/val boundary.
     """
+    from sklearn.model_selection import GroupShuffleSplit
+
     train = queries[queries.split == "train"]
     splitter = GroupShuffleSplit(n_splits=1, test_size=VAL_FRACTION, random_state=SEED)
     _, val_idx = next(splitter.split(train, groups=train["query"].map(normalize_query)))

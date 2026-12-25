@@ -222,22 +222,30 @@ class FeatureExtractor:
 
 def load_extractor(model_key: str) -> FeatureExtractor:
     """The extractor over the full catalog, with the tuned retrieval configs."""
-    import json
-
     from searchfunnel.data.esci import load_products
-    from searchfunnel.paths import CONFIGS
     from searchfunnel.retrieval.dense import DENSE_DIR
 
     products = load_products(["product_id", "title", "brand", "color"])
-    index = BM25Index.load()
+    emb = np.load(DENSE_DIR / model_key / "emb.f16.npy", mmap_mode="r")
+    extractor, cfg = make_extractor(BM25Index.load(), products, emb)
+    assert cfg["model"] == model_key
+    return extractor
+
+
+def make_extractor(index: BM25Index, products, emb) -> tuple[FeatureExtractor, dict]:
+    """Any catalog with the tuned configs. Also returns the hybrid config."""
+    import json
+
+    from searchfunnel.paths import CONFIGS
+
     assert (index.doc_ids == products.product_id.to_numpy().astype(str)).all()
     hybrid = json.loads((CONFIGS / "hybrid.json").read_text())
-    assert hybrid["model"] == model_key
-    return FeatureExtractor(
+    extractor = FeatureExtractor(
         index,
         *(products[c].astype(object).to_numpy() for c in ("title", "brand", "color")),
-        emb=np.load(DENSE_DIR / model_key / "emb.f16.npy", mmap_mode="r"),
+        emb=emb,
         bm25_cfg=BM25Config(**json.loads((CONFIGS / "bm25.json").read_text())["bm25f"]),
         rrf_k=hybrid["rrf_k"],
         dense_weight=hybrid["dense_weight"],
     )
+    return extractor, hybrid

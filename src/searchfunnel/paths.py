@@ -9,6 +9,7 @@ PROCESSED = DATA / "processed"
 ARTIFACTS = ROOT / "artifacts"
 RUNS = ROOT / "runs"
 CONFIGS = ROOT / "configs"
+DEMO = ARTIFACTS / "demo"  # the small catalog and models behind `make demo`
 LTR = ARTIFACTS / "ltr"  # candidate lists, feature tables and ranker models
 REPORTS = ROOT / "reports"
 METRICS = REPORTS / "metrics"

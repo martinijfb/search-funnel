@@ -2,8 +2,7 @@ import numpy as np
 import pytest
 
 from searchfunnel.eval.trec import ranked
-from searchfunnel.retrieval.candidates import fuse_ranks, top
-from searchfunnel.retrieval.fusion import rrf, union
+from searchfunnel.retrieval.fusion import fuse_ranks, rrf, top, union
 
 BM25 = {"q": {"a": 12.0, "b": 9.0, "c": 3.0}}  # ranks a=1 b=2 c=3
 DENSE = {"q": {"c": 0.9, "d": 0.8, "a": 0.1}}  # ranks c=1 d=2 a=3

@@ -14,8 +14,7 @@ import numpy as np
 from searchfunnel.data.esci import load_products, load_queries
 from searchfunnel.eval.trec import write_run
 from searchfunnel.paths import RUNS
-from searchfunnel.retrieval.dense import DENSE_DIR, query_path, search
-from searchfunnel.retrieval.eval_dense import DEPTH, EF_SEARCH
+from searchfunnel.retrieval.dense import DENSE_DIR, DEPTH, EF_SEARCH, query_path, search
 
 
 def main(key: str, split: str) -> None:

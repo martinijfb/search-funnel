@@ -124,13 +124,18 @@ class BM25Index:
                 total += w * self.field_scores(terms, name, cfg.k1, cfg.b[name])
         return total
 
-    def search(self, query: str, cfg: BM25Config, k: int = 1000) -> dict[str, float]:
-        """Top-k docs as {product_id: score}. Docs matching no query term are never returned."""
+    def search_rows(self, query: str, cfg: BM25Config, k: int = 1000):
+        """(rows, scores) of the top k, unordered. Docs matching no query term never appear."""
         s = self.scores(tokenize(query), cfg)
         hit = np.flatnonzero(s)
         if len(hit) > k:
             hit = hit[np.argpartition(-s[hit], k)[:k]]
-        return dict(zip(self.doc_ids[hit].tolist(), s[hit].astype(float).tolist(), strict=True))
+        return hit, s[hit]
+
+    def search(self, query: str, cfg: BM25Config, k: int = 1000) -> dict[str, float]:
+        """Top-k docs as {product_id: score}."""
+        hit, s = self.search_rows(query, cfg, k)
+        return dict(zip(self.doc_ids[hit].tolist(), s.astype(float).tolist(), strict=True))
 
     # ---- build / io ----------------------------------------------------------------
 

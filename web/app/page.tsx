@@ -1,89 +1,93 @@
-import { readFile } from "node:fs/promises";
-import path from "node:path";
+import Link from "next/link";
+import { Suspense } from "react";
 
-import type { SearchResponse } from "@/lib/schema";
+import { Explorer, ExplorerFromUrl } from "@/components/Explorer";
+import { Section } from "@/components/ui";
+import { loadQuery, queries, results } from "@/lib/data";
+import { f3, int } from "@/lib/site";
 
-const LABELS = {
-  E: { text: "Exact", className: "bg-emerald-600 text-white" },
-  S: { text: "Substitute", className: "bg-sky-600 text-white" },
-  C: { text: "Complement", className: "bg-amber-500 text-black" },
-  I: { text: "Irrelevant", className: "bg-rose-600 text-white" },
-} as const;
+const FIRST = "3522"; // "3/16 allen wrench": chosen because its products move a lot
 
-// Runs at build time (static export): read the pipeline's JSON output from public/.
-async function loadQuery(name: string): Promise<SearchResponse> {
-  const file = path.join(process.cwd(), "public", "data", "queries", `${name}.json`);
-  return JSON.parse(await readFile(file, "utf8"));
-}
+const { systems } = results.test;
+const STEPS = [
+  ["Retrieve", int(results.catalog), "BM25F and a fine-tuned bi-encoder search the whole catalog. Their lists are fused into 500 candidates."],
+  ["Rank (L1)", "500", "LightGBM scores every candidate on 30 features and keeps 50."],
+  ["Re-rank (L2)", "50", "A fine-tuned cross-encoder reads each query and product together. Its score joins the features of a second LightGBM model."],
+  ["Show", "10", "The ranked list is the product. No text is generated."],
+];
 
 export default async function Home() {
-  const res = await loadQuery("mock");
-  const finalStage = res.stages[res.stages.length - 1].name;
-  const docs = [...res.docs].sort(
-    (a, b) => (a.stages[finalStage]?.rank ?? Infinity) - (b.stages[finalStage]?.rank ?? Infinity),
-  );
-
+  const initial = await loadQuery(FIRST);
+  const tiles = [
+    {
+      name: "Relevant products found (Recall@500)",
+      from: systems.bm25["recall@500"].mean,
+      to: systems.final["recall@500"].mean,
+    },
+    { name: "Quality of the top 10 (NDCG@10)", from: systems.bm25["ndcg@10"].mean, to: systems.final["ndcg@10"].mean },
+    { name: "First Exact match (MRR@10)", from: systems.bm25["mrr@10_exact"].mean, to: systems.final["mrr@10_exact"].mean },
+  ];
   return (
-    <main className="mx-auto w-full max-w-5xl px-4 py-10">
-      <h1 className="text-3xl font-semibold tracking-tight">Search Funnel</h1>
-      <p className="mt-2 max-w-2xl opacity-70">
-        Multi-stage product search on Amazon ESCI: 1.2M products narrowed to a top 10 by
-        retrieval, a LightGBM ranker and a cross-encoder. Placeholder data until the
-        pipeline is built.
+    <>
+      <h1 className="max-w-3xl text-3xl font-semibold tracking-tight sm:text-4xl">
+        Product search in stages, from {(results.catalog / 1e6).toFixed(1)} million products to ten
+      </h1>
+      <p className="mt-4 max-w-3xl text-ink-2">
+        Each stage costs less per product than the next and only has to hand over a good list. I trained and
+        measured every one on its own, on Amazon&rsquo;s public Shopping Queries Dataset (ESCI).
       </p>
 
-      <section className="mt-8">
-        <p className="text-sm uppercase tracking-wide opacity-60">Query</p>
-        <p className="text-xl font-medium">&ldquo;{res.query}&rdquo;</p>
-        <ol className="mt-4 flex flex-wrap items-stretch gap-2 text-sm">
-          {res.stages.map((s) => (
-            <li key={s.name} className="rounded-lg border border-current/15 px-3 py-2">
-              <div className="font-medium">{s.label}</div>
-              <div className="font-mono opacity-70">
-                {s.input_count.toLocaleString()} → {s.output_count.toLocaleString()} ·{" "}
-                {s.latency_ms} ms
-              </div>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <ol className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {STEPS.map(([name, size, text]) => (
+          <li key={name} className="rounded-xl border border-hairline bg-surface p-4">
+            <div className="text-sm text-ink-2">{name}</div>
+            <div className="mt-1 text-2xl font-semibold">{size}</div>
+            <p className="mt-2 text-sm text-ink-2">{text}</p>
+          </li>
+        ))}
+      </ol>
 
-      <div className="mt-8 overflow-x-auto">
-        <table className="w-full min-w-[640px] text-left text-sm">
-          <thead className="opacity-60">
-            <tr>
-              {res.stages.map((s) => (
-                <th key={s.name} className="py-2 pr-3 font-mono font-normal">
-                  {s.name}
-                </th>
-              ))}
-              <th className="py-2 pr-3 font-normal">Label</th>
-              <th className="py-2 font-normal">Product</th>
-            </tr>
-          </thead>
-          <tbody>
-            {docs.map((d) => (
-              <tr key={d.product_id} className="border-t border-current/10">
-                {res.stages.map((s) => (
-                  <td key={s.name} className="py-2 pr-3 font-mono tabular-nums">
-                    {d.stages[s.name]?.rank ?? "–"}
-                  </td>
-                ))}
-                <td className="py-2 pr-3">
-                  {d.label ? (
-                    <span className={`rounded px-1.5 py-0.5 text-xs ${LABELS[d.label].className}`}>
-                      {LABELS[d.label].text}
-                    </span>
-                  ) : (
-                    <span className="text-xs opacity-60">unjudged</span>
-                  )}
-                </td>
-                <td className="py-2">{d.title}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-    </main>
+      <Section
+        title="What the funnel adds over keyword search"
+        intro={
+          <>
+            BM25F alone, then the full funnel, on the {int(results.queries.test)} test queries.{" "}
+            <Link href="/results" className="text-accent-ink underline underline-offset-2">
+              All results
+            </Link>
+          </>
+        }
+      >
+        <dl className="grid gap-3 sm:grid-cols-3">
+          {tiles.map((t) => (
+            <div key={t.name} className="rounded-xl border border-hairline bg-surface p-4">
+              <dt className="text-sm text-ink-2">{t.name}</dt>
+              <dd className="mt-1 text-2xl font-semibold">
+                {f3(t.from)} → {f3(t.to)}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </Section>
+
+      <Section
+        id="explore"
+        title="Follow a query through the funnel"
+        intro={
+          <>
+            Real results on the full catalog, saved with every product&rsquo;s rank at every stage.
+            The queries are the 15 written-up failure cases and a random sample, spread over rare and
+            common words, with extra &ldquo;without&rdquo; and &ldquo;not&rdquo; queries. None was
+            picked by its score. The one shown first was chosen because its products move a lot between
+            stages. Queries about adult, drug, weapon or medical products, or with explicit product
+            titles, are left out.
+          </>
+        }
+      >
+        <Suspense fallback={<Explorer entries={queries} initial={initial} />}>
+          <ExplorerFromUrl entries={queries} initial={initial} />
+        </Suspense>
+      </Section>
+    </>
   );
 }
