@@ -16,11 +16,11 @@ export const STAGE_SHORT: Record<StageName, string> = {
 
 export type Relevance = "E" | "S" | "C" | "I";
 
-export const RELEVANCE: Record<Relevance, { name: string; color: string; onColor: string }> = {
-  E: { name: "Exact", color: "var(--rel-e)", onColor: "#ffffff" },
-  S: { name: "Substitute", color: "var(--rel-s)", onColor: "#0b0b0b" },
-  C: { name: "Complement", color: "var(--rel-c)", onColor: "#0b0b0b" },
-  I: { name: "Irrelevant", color: "var(--rel-i)", onColor: "#ffffff" },
+export const RELEVANCE: Record<Relevance, { name: string; color: string }> = {
+  E: { name: "Exact", color: "var(--rel-e)" },
+  S: { name: "Substitute", color: "var(--rel-s)" },
+  C: { name: "Complement", color: "var(--rel-c)" },
+  I: { name: "Irrelevant", color: "var(--rel-i)" },
 };
 
 export const f3 = (x: number) => x.toFixed(3);

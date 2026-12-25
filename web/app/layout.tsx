@@ -1,48 +1,34 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Instrument_Sans } from "next/font/google";
 import { Nav } from "@/components/Nav";
 import { API, REPO } from "@/lib/site";
 
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const instrument = Instrument_Sans({ variable: "--font-instrument", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: { default: "Search Funnel", template: "%s · Search Funnel" },
+  title: { default: "Search Funnel", template: "%s | Search Funnel" },
   description:
     "Multi-stage product search over 1.2M Amazon products, with every stage trained and measured on its own.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${instrument.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         <Nav />
-        <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10">{children}</main>
-        <footer className="border-t border-hairline">
-          <p className="mx-auto w-full max-w-6xl px-4 py-6 text-sm text-ink-2">
-            {!API && (
-              <>
-                This is a static site with saved results. For live search,{" "}
-                <a href={REPO} className="text-accent-ink underline underline-offset-2">
-                  clone the repo and run it locally
-                </a>
-                .{" "}
-              </>
-            )}
-            Data: Amazon Shopping Queries Dataset (ESCI), US English.
-          </p>
+        <main className="flex-1 pb-24">{children}</main>
+        <footer className="border-t border-hairline text-ink-2">
+          <div className="wrap flex flex-wrap items-baseline justify-between gap-x-10 gap-y-2 py-8 text-sm">
+            <p className="max-w-2xl">
+              Data: Amazon Shopping Queries Dataset (ESCI), US English.
+              {!API && " This site shows saved results. To search with your own words, run it on your computer."}
+            </p>
+            <a href={REPO} className="link">
+              Code and setup on GitHub
+            </a>
+          </div>
         </footer>
       </body>
     </html>

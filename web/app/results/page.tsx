@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
-import { Bars, Effects, SegmentedBar } from "@/components/charts";
+import { Bars, Effects, type Step, Waterfall } from "@/components/charts";
 import { LineChart, type Series } from "@/components/LineChart";
-import { Card, DataTable, PageTitle, Section, TableView } from "@/components/ui";
+import { DataTable, PageTitle, Section, TableView } from "@/components/ui";
 import { comparison, results } from "@/lib/data";
 import { f3, int, pct, pValue, signed } from "@/lib/site";
 
@@ -31,11 +31,11 @@ const interval = (t: { ci_low: number; ci_high: number }) =>
   `[${signed(t.ci_low)}, ${signed(t.ci_high)}]`;
 
 /** A number with a thin bar, so a column can be read as a chart. */
-function Meter({ value, max }: { value: number; max: number }) {
+function Meter({ value, max, on }: { value: number; max: number; on: boolean }) {
   return (
     <span className="inline-block w-24 text-left">
-      <span className="tabular-nums">{f3(value)}</span>
-      <span className="mt-1 block h-1 rounded-r bg-accent" style={{ width: `${(100 * value) / max}%` }} />
+      <span className={`tabular-nums ${on ? "font-semibold" : ""}`}>{f3(value)}</span>
+      <span className={`mt-1.5 block h-1 rounded-r-[2px] ${on ? "bg-accent" : "bg-mute"}`} style={{ width: `${(100 * value) / max}%` }} />
     </span>
   );
 }
@@ -45,9 +45,9 @@ function Ladder() {
     METRICS.map((m) => [m.key, Math.max(...LADDER.map((s) => test.systems[s.key][m.key].mean))]),
   );
   return (
-    <Card>
       <DataTable
         caption="Every system on the test split"
+        mark={LADDER.length - 1}
         columns={[
           { head: "System" },
           ...METRICS.map((m) => ({ head: m.name })),
@@ -57,9 +57,9 @@ function Ladder() {
         rows={LADDER.map((s) => {
           const step = "before" in s ? comparison(s.before, s.key, s.metric) : null;
           return [
-            <span key="n" className="font-medium">{s.name}</span>,
+            <span key="n" className="font-semibold">{s.name}</span>,
             ...METRICS.map((m) => (
-              <Meter key={m.key} value={test.systems[s.key][m.key].mean} max={max[m.key]} />
+              <Meter key={m.key} value={test.systems[s.key][m.key].mean} max={max[m.key]} on={s.key === "final"} />
             )),
             Math.round(latency.systems.cpu[s.ms].p95),
             step ? (
@@ -75,46 +75,21 @@ function Ladder() {
           ];
         })}
       />
-    </Card>
   );
 }
 
 function Lost() {
   const lost = test["ndcg@10_lost"];
   const gap = lost.retrieval + lost.l1_cut + lost.l2_order + lost.unjudged;
-  const rows = [
-    ["Reached", test.systems.final["ndcg@10"].mean, "What the funnel scores", "var(--accent)", "#ffffff"],
-    ["Retrieval", lost.retrieval, "Relevant products that are not among the 500 candidates", "var(--series-2)", "#ffffff"],
-    ["L1's cut", lost.l1_cut, "Candidates that L1 did not keep in its 50", "var(--series-3)", "#ffffff"],
-    ["Final order", lost.l2_order, "Judged products of the 50, in the wrong order", "var(--series-4)", "#0b0b0b"],
-    ["Unjudged", lost.unjudged, "Top-10 products nobody judged, counted as irrelevant", "var(--series-5)", "#ffffff"],
-  ] as const;
-  return (
-    <Card>
-      <SegmentedBar
-        label="NDCG@10 reached and lost, out of 1"
-        parts={rows.map(([name, value, text, color, onColor]) => ({
-          name,
-          value,
-          color,
-          onColor,
-          tip: (
-            <>
-              <strong className="text-ink">{f3(value)}</strong> {name}
-              <br />
-              {text}
-            </>
-          ),
-        }))}
-      />
-      <TableView>
-        <DataTable
-          columns={[{ head: "Part" }, { head: "What it is" }, { head: "NDCG@10", align: "right" }, { head: "Share of the loss", align: "right" }]}
-          rows={rows.map(([name, value, text], i) => [name, text, f3(value), i ? pct(value / gap) : "–"])}
-        />
-      </TableView>
-    </Card>
-  );
+  const share = (x: number) => `${pct(x / gap)} of the loss.`;
+  const steps: Step[] = [
+    { name: "Reached", value: test.systems.final["ndcg@10"].mean, text: "What the funnel scores.", kind: "reached" },
+    { name: "Retrieval", value: lost.retrieval, text: `Relevant products missing from the 500 candidates. ${share(lost.retrieval)}`, kind: "lost" },
+    { name: "L1’s cut", value: lost.l1_cut, text: `Candidates that L1 did not keep in its 50. ${share(lost.l1_cut)}`, kind: "lost" },
+    { name: "Final order", value: lost.l2_order, text: `Judged products of the 50, in the wrong order. ${share(lost.l2_order)}`, kind: "lost" },
+    { name: "Unjudged", value: lost.unjudged, text: `Top-10 products nobody judged, counted as irrelevant. ${share(lost.unjudged)}`, kind: "unknown" },
+  ];
+  return <Waterfall label="NDCG@10 reached and lost, out of 1" steps={steps} />;
 }
 
 type Depths = Record<string, { "ndcg@10": { mean: number }; "ndcg@10_judged": { mean: number } }>;
@@ -122,7 +97,7 @@ type Depths = Record<string, { "ndcg@10": { mean: number }; "ndcg@10_judged": { 
 function Depth() {
   const systems: { name: string; color: string; depths: Depths }[] = [
     { name: "LightGBM + cross-encoder", color: "var(--accent)", depths: depth.final },
-    { name: "Cross-encoder alone", color: "var(--series-2)", depths: depth.cross_encoder },
+    { name: "Cross-encoder alone", color: "var(--rel-c)", depths: depth.cross_encoder },
   ];
   const lines = (metric: "ndcg@10" | "ndcg@10_judged"): Series[] =>
     systems.map((s) => ({
@@ -134,22 +109,22 @@ function Depth() {
     }));
   const ks = Object.keys(depth.cross_encoder);
   return (
-    <Card>
-      <div className="mb-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-ink-2">
+    <>
+      <div className="mb-4 flex flex-wrap gap-x-6 gap-y-1 text-sm">
         {systems.map((s) => (
           <span key={s.name} className="flex items-center gap-1.5">
-            <span className="h-0.5 w-4" style={{ background: s.color }} />
+            <span className="h-0.5 w-5" style={{ background: s.color }} />
             {s.name}
           </span>
         ))}
       </div>
       <div className="grid gap-6 md:grid-cols-2">
         <div>
-          <h3 className="text-sm font-medium">NDCG@10, unjudged = irrelevant</h3>
+          <h3 className="text-sm">NDCG@10, unjudged = irrelevant</h3>
           <LineChart series={lines("ndcg@10")} xLabel="Products re-ranked (K)" yTicks={[0.33, 0.34, 0.35, 0.36, 0.37, 0.38]} />
         </div>
         <div>
-          <h3 className="text-sm font-medium">NDCG@10, judged products only</h3>
+          <h3 className="text-sm">NDCG@10, judged products only</h3>
           <LineChart series={lines("ndcg@10_judged")} xLabel="Products re-ranked (K)" yTicks={[0.72, 0.73, 0.74, 0.75]} />
         </div>
       </div>
@@ -170,7 +145,7 @@ function Depth() {
           ])}
         />
       </TableView>
-    </Card>
+    </>
   );
 }
 
@@ -188,17 +163,18 @@ const TIMED = [
 function Latency() {
   const { stages, systems } = latency;
   return (
-    <Card>
+    <>
       <Bars
+        mark="Cross-encoder on 50"
         bars={TIMED.map(([key, label]) => ({
           label,
           value: stages[key].p50,
           text: `${stages[key].p50.toFixed(1)} ms`,
           tip: (
             <>
-              <strong className="text-ink">{stages[key].p50.toFixed(1)} ms</strong> median
+              <strong>{stages[key].p50.toFixed(1)} ms</strong> median
               <br />
-              <strong className="text-ink">{stages[key].p95.toFixed(1)} ms</strong> 95th percentile
+              <strong>{stages[key].p95.toFixed(1)} ms</strong> 95th percentile
             </>
           ),
         }))}
@@ -214,7 +190,7 @@ function Latency() {
           ]}
         />
       </TableView>
-    </Card>
+    </>
   );
 }
 
@@ -235,7 +211,7 @@ function Ablation() {
     .filter((d) => d.metric === "ndcg@10")
     .sort((a, b) => a.delta - b.delta);
   return (
-    <Card>
+    <>
       <Effects
         domain={[-0.011, 0.007]}
         effects={drops.map((d) => ({
@@ -245,20 +221,21 @@ function Ablation() {
           high: d.ci_high,
           tip: (
             <>
-              <strong className="text-ink">{signed(d.delta, 4)}</strong> NDCG@10 without it
+              <strong>{signed(d.delta, 4)}</strong> NDCG@10 without it
               <br />
               95% interval {signed(d.ci_low, 4)} to {signed(d.ci_high, 4)}, {pValue(d.p_value)}
             </>
           ),
         }))}
       />
+      <p className="mt-3 text-sm text-ink-2">The bar is the 95% interval. Grey means it includes zero.</p>
       <TableView>
         <DataTable
           columns={[{ head: "Feature group removed" }, { head: "Change in NDCG@10", align: "right" }, { head: "95% interval", align: "right" }, { head: "p", align: "right" }]}
           rows={drops.map((d) => [GROUP_NAMES[d.dropped], signed(d.delta, 4), `${signed(d.ci_low, 4)} to ${signed(d.ci_high, 4)}`, pValue(d.p_value)])}
         />
       </TableView>
-    </Card>
+    </>
   );
 }
 
@@ -274,11 +251,11 @@ const QUERY_GROUPS: Record<string, { title: string; value: (v: string) => string
 
 function QueryGroups() {
   return (
-    <Card>
-      <div className="grid gap-8 lg:grid-cols-3">
+    <>
+      <div className="grid gap-10 lg:grid-cols-3">
         {Object.entries(QUERY_GROUPS).map(([group, g]) => (
           <div key={group}>
-            <h3 className="mb-2 text-sm font-medium">{g.title}</h3>
+            <h3 className="mb-2 text-sm">{g.title}</h3>
             <Effects
               domain={[-0.02, 0.085]}
               effects={test.breakdowns
@@ -292,7 +269,7 @@ function QueryGroups() {
                     high: t.ci_high,
                     tip: (
                       <>
-                        <strong className="text-ink">{signed(t.delta)}</strong> {interval(t)}
+                        <strong>{signed(t.delta)}</strong> {interval(t)}
                         <br />
                         {f3(b["ndcg@10 bm25"])} → {f3(b["ndcg@10 final"])}, {int(b.n)} queries
                       </>
@@ -303,6 +280,7 @@ function QueryGroups() {
           </div>
         ))}
       </div>
+      <p className="mt-3 text-sm text-ink-2">The bar is the 95% interval. Grey means it includes zero.</p>
       <TableView>
         <DataTable
           columns={[
@@ -327,7 +305,7 @@ function QueryGroups() {
           ])}
         />
       </TableView>
-    </Card>
+    </>
   );
 }
 
@@ -352,6 +330,7 @@ export default function Results() {
       </PageTitle>
 
       <Section
+        wide
         title="Every stage improves the metric it is responsible for"
         intro={
           <p>
@@ -363,7 +342,7 @@ export default function Results() {
         }
       >
         <Ladder />
-        <p className="mt-3 max-w-3xl text-sm text-ink-2">
+        <p className="mt-4 max-w-2xl text-ink-2">
           Compared query by query with BM25F, the funnel is better on{" "}
           {pct(test.final_vs_bm25.better)} and worse on {pct(test.final_vs_bm25.worse)}. Dense
           retrieval alone finds more relevant products than BM25F but has a lower NDCG@10, partly
@@ -428,6 +407,7 @@ export default function Results() {
       </Section>
 
       <Section
+        wide
         title="The gain over BM25F is spread evenly"
         intro={
           <p>
@@ -441,7 +421,7 @@ export default function Results() {
       </Section>
 
       <Section title="What fine-tuning bought">
-        <ul className="max-w-3xl list-disc space-y-2 pl-5">
+        <ul className="max-w-2xl list-disc space-y-3 pl-5">
           <li>
             Bi-encoder: {signed(encoder.delta)} Recall@500 {interval(encoder)}.
           </li>
@@ -463,7 +443,7 @@ export default function Results() {
         title="Did validation predict test?"
         intro={<p>Yes. Every step keeps its sign and roughly its size.</p>}
       >
-        <Card>
+        <>
           <DataTable
             columns={[{ head: "Step" }, { head: "Metric" }, { head: "Validation", align: "right" }, { head: "Test", align: "right" }]}
             rows={steps.map((s) => {
@@ -472,8 +452,8 @@ export default function Results() {
               return [s.name, METRIC_NAME[s.metric], `${signed(v.delta)} ${interval(v)}`, `${signed(t.delta)} ${interval(t)}`];
             })}
           />
-        </Card>
-        <p className="mt-3 text-sm text-ink-2">
+        </>
+        <p className="mt-4 text-ink-2">
           Validation has {int(val.systems.bm25["ndcg@10"].n)} queries, test has{" "}
           {int(test.systems.bm25["ndcg@10"].n)}.
         </p>

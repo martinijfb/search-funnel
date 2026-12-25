@@ -7,7 +7,7 @@ no text generation; the ranked list is the product.
 **[See it live](https://web-seven-zeta-58.vercel.app/)**: follow 195 real queries through every stage
 and see where good products get lost.
 
-![A query in the explorer: rank of each product at every stage](docs/explorer.png)
+![The products of one query on their way through the funnel, from 500 candidates to the final top 10](docs/explorer.png)
 
 ```mermaid
 flowchart LR
@@ -82,6 +82,9 @@ part alone; the [Makefile](Makefile) lists them.
   feature. If both had seen the same queries, that feature would look better in training than in use.
 - **Rankers train on what retrieval returns,** with unjudged candidates as irrelevant. Training on
   judged products only gave L1 no gain, because most of them are relevant.
+- **My own embedding model, although OpenAI's finds more.** On test, `text-embedding-3-small` beats the
+  fine-tuned bge-small on Recall@500 ([comparison](reports/openai_comparison.md)). Mine is free, runs
+  on a laptop and has vectors a quarter of the size.
 - **The cross-encoder's score is a feature, not the final order.** Sorting by it alone lowers NDCG@10.
 - **The server has no PyTorch and no LightGBM.** Both crash next to FAISS on macOS, so all models run
   in ONNX Runtime. A test checks that live rankings match the offline runs.
