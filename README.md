@@ -105,5 +105,10 @@ didn't work.
 
 Tests: `make test`. Lint: `make lint`.
 
-Product data is from ESCI (Apache 2.0). The explanations of the failure cases were written by Claude,
+## Licence
+
+The code is under the [MIT licence](LICENSE). The product data comes from ESCI (Apache 2.0). The
+fine-tuned models start from bge-small (MIT) and MS MARCO MiniLM (Apache 2.0).
+
+The explanations of the failure cases were written by Claude,
 an AI model, from the result lists.

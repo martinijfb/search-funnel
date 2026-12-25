@@ -5,6 +5,8 @@ description = "Multi-stage product search (BM25 + dense -> LightGBM -> cross-enc
 authors = [
     { name = "Martin Fernandes", email = "martinijfb@gmail.com" }
 ]
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
     "faiss-cpu>=1.15.1",
