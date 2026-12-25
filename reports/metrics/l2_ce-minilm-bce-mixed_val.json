@@ -1,0 +1,37 @@
+{
+  "name": "l2_ce-minilm-bce-mixed_val",
+  "split": "val",
+  "config": {
+    "stage": "l2",
+    "model": "ce-minilm-bce-mixed",
+    "depth": 50
+  },
+  "results": {
+    "ndcg@10": {
+      "mean": 0.32849965453871344,
+      "n": 2089
+    },
+    "mrr@10": {
+      "mean": 0.54627546407106,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.6910483484921014,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7366686843104254,
+      "n": 2089
+    },
+    "mrr@10_exact": {
+      "mean": 0.49056452164398545,
+      "n": 2089
+    },
+    "task1_ndcg": {
+      "mean": 0.827944306483692,
+      "n": 2089
+    }
+  },
+  "git_commit": "dde7f90",
+  "created": "2026-12-25T04:37:35+00:00"
+}

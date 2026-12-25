@@ -4,6 +4,7 @@
   hybrid runs and their metrics, and compares with the Phase 2 bi-encoder that was
   fine-tuned on all train queries.
 - ltr: the train queries no encoder was fine-tuned on. LTR training data.
+- encoder: the other train queries. Hard negatives for fine-tuning the cross-encoder.
 - test: final tables only.
 
 This process loads faiss (never torch or LightGBM). Needs the BM25 runs (run_bm25) and the
@@ -20,7 +21,13 @@ import faiss
 import numpy as np
 import pandas as pd
 
-from searchfunnel.data.esci import load_products, load_qrels, load_queries, load_train_part
+from searchfunnel.data.esci import (
+    TRAIN_PARTS,
+    load_products,
+    load_qrels,
+    load_queries,
+    load_train_part,
+)
 from searchfunnel.eval.metrics import per_query
 from searchfunnel.eval.report import save_metrics
 from searchfunnel.eval.significance import paired_bootstrap
@@ -92,8 +99,8 @@ def main(splits: list[str]) -> None:
     LTR.mkdir(parents=True, exist_ok=True)
 
     for split in splits:
-        source = "train" if split == "ltr" else split
-        queries = load_train_part("ltr") if split == "ltr" else load_queries(split)
+        source = "train" if split in TRAIN_PARTS else split
+        queries = load_train_part(split) if split in TRAIN_PARTS else load_queries(split)
         qids = queries.query_id.tolist()
         emb_row = pd.Series(np.arange(len(load_queries(source))), load_queries(source).query_id)
         q_emb = np.load(query_path(MODEL, source))[emb_row[qids]]
@@ -138,7 +145,7 @@ def main(splits: list[str]) -> None:
         cands = pd.concat(frames, ignore_index=True)
         cands.to_parquet(LTR / f"candidates_{split}.parquet", index=False)
         print(f"{split}: {len(qids):,} queries, {len(cands):,} candidates", flush=True)
-        if split == "ltr":
+        if split in TRAIN_PARTS:
             continue
 
         dense_run = {

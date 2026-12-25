@@ -1,0 +1,37 @@
+{
+  "name": "l2_ce-minilm-lambda_val",
+  "split": "val",
+  "config": {
+    "stage": "l2",
+    "model": "ce-minilm-lambda",
+    "depth": 50
+  },
+  "results": {
+    "ndcg@10": {
+      "mean": 0.34632513485475713,
+      "n": 2089
+    },
+    "mrr@10": {
+      "mean": 0.5763213582864134,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.676256582096697,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7391477111809828,
+      "n": 2089
+    },
+    "mrr@10_exact": {
+      "mean": 0.5198467786667883,
+      "n": 2089
+    },
+    "task1_ndcg": {
+      "mean": 0.8686645748222477,
+      "n": 2089
+    }
+  },
+  "git_commit": "dde7f90",
+  "created": "2026-12-25T04:37:37+00:00"
+}

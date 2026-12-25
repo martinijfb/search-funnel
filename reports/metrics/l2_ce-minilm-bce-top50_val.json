@@ -1,0 +1,37 @@
+{
+  "name": "l2_ce-minilm-bce-top50_val",
+  "split": "val",
+  "config": {
+    "stage": "l2",
+    "model": "ce-minilm-bce-top50",
+    "depth": 50
+  },
+  "results": {
+    "ndcg@10": {
+      "mean": 0.3620690247471258,
+      "n": 2089
+    },
+    "mrr@10": {
+      "mean": 0.5899317665473721,
+      "n": 2089
+    },
+    "unjudged@10": {
+      "mean": 0.6513642891335567,
+      "n": 2089
+    },
+    "ndcg@10_judged": {
+      "mean": 0.7354131506870972,
+      "n": 2089
+    },
+    "mrr@10_exact": {
+      "mean": 0.5317749055901282,
+      "n": 2089
+    },
+    "task1_ndcg": {
+      "mean": 0.8572315636435843,
+      "n": 2089
+    }
+  },
+  "git_commit": "dde7f90",
+  "created": "2026-12-25T04:37:36+00:00"
+}

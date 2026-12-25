@@ -16,7 +16,13 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import pandas as pd
 
-from searchfunnel.data.esci import GAINS, load_judgements, load_products, load_queries
+from searchfunnel.data.esci import (
+    GAINS,
+    TRAIN_PARTS,
+    load_judgements,
+    load_products,
+    load_queries,
+)
 from searchfunnel.features.extract import FEATURES, FeatureExtractor, load_extractor
 from searchfunnel.paths import CONFIGS, LTR
 from searchfunnel.retrieval.dense import query_path
@@ -42,7 +48,7 @@ def _extract_chunk(chunk: list[tuple]) -> tuple[np.ndarray, list[float]]:
 
 
 def build(split: str, pool: ProcessPoolExecutor, model: str) -> None:
-    source = "train" if split == "ltr" else split
+    source = "train" if split in TRAIN_PARTS else split
     queries = load_queries(source)
     q_emb = np.load(query_path(model, source))
     assert len(q_emb) == len(queries)
