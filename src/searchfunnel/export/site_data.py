@@ -183,6 +183,7 @@ def cmd_tables() -> None:
             "hybridAllTrain": metrics("hybrid_bge-small-ft_val")["recall@500"]["mean"],
             "hybridEncoderPart": metrics("hybrid_bge-small-ft60_val")["recall@500"]["mean"],
         },
+        "openai": metrics("openai_comparison_test"),
         "unjudgedCheck": unjudged_check(),
         "failures": failure_cases(),
     }

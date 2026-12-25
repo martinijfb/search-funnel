@@ -31,6 +31,7 @@ def loaded_after_import(module: str) -> set[str]:
         ("searchfunnel.ranking.cross_encoder", {"faiss", "lightgbm"}),
         ("searchfunnel.training.cross_encoder", {"faiss", "lightgbm"}),
         ("searchfunnel.retrieval.run_dense", {"torch", "lightgbm"}),
+        ("searchfunnel.retrieval.openai_compare", {"torch", "faiss", "lightgbm"}),
         ("searchfunnel.ranking.run_ltr", {"torch", "faiss"}),
         ("searchfunnel.serve.engine", {"torch", "lightgbm"}),  # faiss + ONNX Runtime
         ("searchfunnel.serve.app", {"torch", "lightgbm"}),
