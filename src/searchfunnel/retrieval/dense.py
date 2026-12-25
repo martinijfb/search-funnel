@@ -29,6 +29,8 @@ from searchfunnel.paths import ARTIFACTS
 
 DENSE_DIR = ARTIFACTS / "dense"
 BULLET_WORDS = 40
+DEPTH = 1000  # products each retriever returns
+EF_SEARCH = 1000  # >= DEPTH; at 256, only 72% of the top 1000 matched exact search
 
 
 @dataclass(frozen=True)

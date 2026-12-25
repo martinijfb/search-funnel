@@ -59,15 +59,13 @@ def retrieval() -> None:
     import faiss
 
     from searchfunnel.retrieval.bm25 import BM25Config, BM25Index
-    from searchfunnel.retrieval.candidates import fuse_ranks, top
-    from searchfunnel.retrieval.dense import DENSE_DIR, query_path
-    from searchfunnel.retrieval.eval_dense import DEPTH, EF_SEARCH
+    from searchfunnel.retrieval.dense import DENSE_DIR, DEPTH, EF_SEARCH, query_path
+    from searchfunnel.retrieval.fusion import fuse_ranks, id_order_of, top
 
     hybrid, bm25_cfg = config("hybrid"), BM25Config(**config("bm25")["bm25f"])
     index, q_emb = BM25Index.load(), np.load(query_path(hybrid["model"], "val"))
     row_of = pd.Series(np.arange(index.n_docs), index=index.doc_ids)
-    id_order = np.empty(index.n_docs, dtype=np.int64)
-    id_order[np.argsort(index.doc_ids)] = np.arange(index.n_docs)
+    id_order = id_order_of(index.doc_ids)
     hnsw = faiss.read_index(str(DENSE_DIR / hybrid["model"] / "hnsw.faiss"))
     hnsw.hnsw.efSearch = EF_SEARCH
     faiss.omp_set_num_threads(1)

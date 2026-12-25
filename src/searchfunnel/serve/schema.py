@@ -23,6 +23,12 @@ class Stage(Strict):
     input_count: int
     output_count: int
     latency_ms: float
+    metrics: dict[str, float] | None = Field(
+        default=None,
+        description="Quality of this stage's list when the query is judged: ndcg@10 (unjudged = "
+        "irrelevant), ndcg@10_judged, and relevant_kept, the share of relevant products (E or S) "
+        "still in the output",
+    )
 
 
 class StagePosition(Strict):
@@ -46,8 +52,10 @@ class SearchResponse(Strict):
     query_id: str | None = Field(default=None, description="ESCI query id when the query is judged")
     source: Literal["static", "live"]
     stages: list[Stage]
-    docs: list[DocTrace] = Field(description="Every doc that reached at least the L1 stage")
+    docs: list[DocTrace] = Field(
+        description="Every doc L1 kept, in final order, then the relevant products that were lost"
+    )
     total_latency_ms: float
-    metrics: dict[str, float] | None = Field(
-        default=None, description="Per-query metrics (e.g. ndcg@10) when judgements exist"
+    relevant_count: int | None = Field(
+        default=None, description="Judged relevant products (E or S) in the catalog"
     )

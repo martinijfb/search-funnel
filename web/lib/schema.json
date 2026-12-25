@@ -109,6 +109,22 @@
         "latency_ms": {
           "title": "Latency Ms",
           "type": "number"
+        },
+        "metrics": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Quality of this stage's list when the query is judged: ndcg@10 (unjudged = irrelevant), ndcg@10_judged, and relevant_kept, the share of relevant products (E or S) still in the output",
+          "title": "Metrics"
         }
       },
       "required": [
@@ -191,7 +207,7 @@
       "type": "array"
     },
     "docs": {
-      "description": "Every doc that reached at least the L1 stage",
+      "description": "Every doc L1 kept, in final order, then the relevant products that were lost",
       "items": {
         "$ref": "#/$defs/DocTrace"
       },
@@ -202,21 +218,18 @@
       "title": "Total Latency Ms",
       "type": "number"
     },
-    "metrics": {
+    "relevant_count": {
       "anyOf": [
         {
-          "additionalProperties": {
-            "type": "number"
-          },
-          "type": "object"
+          "type": "integer"
         },
         {
           "type": "null"
         }
       ],
       "default": null,
-      "description": "Per-query metrics (e.g. ndcg@10) when judgements exist",
-      "title": "Metrics"
+      "description": "Judged relevant products (E or S) in the catalog",
+      "title": "Relevant Count"
     }
   },
   "required": [

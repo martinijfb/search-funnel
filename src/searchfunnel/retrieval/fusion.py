@@ -33,6 +33,30 @@ def rrf_from_ranks(ranks: list[np.ndarray], k: float, weights: list[float]) -> n
     )
 
 
+def id_order_of(ids: np.ndarray) -> np.ndarray:
+    """Each row's position when sorted by product id: the tie-break `trec.ranked` uses."""
+    order = np.empty(len(ids), dtype=np.int64)
+    order[np.argsort(ids)] = np.arange(len(ids))
+    return order
+
+
+def fuse_ranks(bm25: np.ndarray, dense: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """(rows, bm25_rank, dense_rank) over the union of two ranked row lists."""
+    rows = np.union1d(bm25, dense)
+    ranks = []
+    for ranked_rows in (bm25, dense):
+        r = np.full(len(rows), np.nan)
+        r[np.searchsorted(rows, ranked_rows)] = np.arange(1, len(ranked_rows) + 1)
+        ranks.append(r)
+    return rows, ranks[0], ranks[1]
+
+
+def top(rows, r_bm25, r_dense, id_order, k: float, w: float, depth: int) -> np.ndarray:
+    """Positions of the best `depth` docs by RRF; ties break on product id, as in `ranked`."""
+    score = rrf_from_ranks([r_bm25, r_dense], k, [1.0, w])
+    return np.lexsort((id_order[rows], -score))[:depth]
+
+
 def union(runs: list[Run], depth: int) -> Run:
     """Every doc in the top `depth` of any run. Score = best reciprocal rank (for ordering only)."""
     out: Run = {}

@@ -32,6 +32,11 @@ def loaded_after_import(module: str) -> set[str]:
         ("searchfunnel.training.cross_encoder", {"faiss", "lightgbm"}),
         ("searchfunnel.retrieval.run_dense", {"torch", "lightgbm"}),
         ("searchfunnel.ranking.run_ltr", {"torch", "faiss"}),
+        ("searchfunnel.serve.engine", {"torch", "lightgbm"}),  # faiss + ONNX Runtime
+        ("searchfunnel.serve.app", {"torch", "lightgbm"}),
+        ("searchfunnel.export.onnx_models", {"faiss"}),
+        ("searchfunnel.export.demo_catalog", {"faiss", "torch", "lightgbm"}),
+        ("searchfunnel.export.site_data", {"faiss", "torch", "lightgbm"}),
         ("searchfunnel.eval.final", {"torch", "faiss", "lightgbm"}),
         ("searchfunnel.eval.latency", {"torch", "faiss", "lightgbm"}),  # each command loads one
         ("searchfunnel.features.extract", {"torch", "faiss", "lightgbm"}),  # used by all

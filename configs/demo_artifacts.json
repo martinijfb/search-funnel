@@ -1,0 +1,38 @@
+{
+  "repo": "martinijfb/search-funnel-demo",
+  "revision": "c57e1bb425ad4bddcb5a1e9b884938a8a705197e",
+  "files": {
+    "products.parquet": {
+      "sha256": "f14e3b6245a36f89dd64f5b81ff671c365762d3961ed99a9ba3db2d18b0e59db",
+      "bytes": 99339149
+    },
+    "dense/emb.f16.npy": {
+      "sha256": "00badeb7e1b95324b420aac23f8f9459b511b1735d490216fad4e1c9c68a9361",
+      "bytes": 153600128
+    },
+    "models/encoder.onnx": {
+      "sha256": "e3256798ad1f204292ece2c1487e707c64975dcf940a8043e01e718ff7a6cfab",
+      "bytes": 132926412
+    },
+    "models/encoder.tokenizer.json": {
+      "sha256": "aac58ebff064d4cb1c8349b050877c435ba6ef82a2566bcf8c393805a1b3e5ad",
+      "bytes": 711781
+    },
+    "models/cross_encoder.onnx": {
+      "sha256": "421638a706f5844a8db9f7a471be56349f58633206090910fab5de632113844a",
+      "bytes": 90899456
+    },
+    "models/cross_encoder.tokenizer.json": {
+      "sha256": "1df3266d8f29dd3afdf73a9ee31322104ff93f8575a6bae998be07284b792e89",
+      "bytes": 711649
+    },
+    "models/l1.onnx": {
+      "sha256": "8ad799820b6975883dc20aa79e7090c4b85d1b55f5de4de0aa59d64bbf0c6cbd",
+      "bytes": 926280
+    },
+    "models/l2.onnx": {
+      "sha256": "d4b36994d3e4d826c9673f5034b787e5453f57f257ced65e58e38eeb78dd4938",
+      "bytes": 575412
+    }
+  }
+}
