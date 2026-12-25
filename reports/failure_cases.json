@@ -1,0 +1,156 @@
+{
+  "split": "test",
+  "written_by": "Claude, reading each result list; not a human annotator",
+  "cases": [
+    {
+      "query_id": "21990",
+      "query": "camiseta para el agua con capucha",
+      "group": "retrieval",
+      "ndcg@10_bm25": 0.0,
+      "ndcg@10_final": 0.0,
+      "reason": "Query in another language",
+      "cause": "system",
+      "explanation": "Spanish for \"hooded water shirt\". The right products are English listings for sun-protection hoodies and swim shirts. BM25 can only match Spanish words, and both encoders are English models, so the list fills up with anything written in Spanish: books, football shirts, a ski mask. None of the 9 relevant products is among the 500 candidates."
+    },
+    {
+      "query_id": "48505",
+      "query": "halitosis treatment",
+      "group": "retrieval",
+      "ndcg@10_bm25": 0.2932,
+      "ndcg@10_final": 0.2932,
+      "reason": "Rare word buried in the details",
+      "cause": "system",
+      "explanation": "Two of the missing Exact products are TheraBreath mouthwashes. They mention \"halitosis\" only in their bullets, past the first 40 words the bi-encoder reads, and BM25F gives bullets a low weight. Thousands of products matching only the common word \"treatment\" outrank them (they sit near rank 4,300). The top 10 itself is about bad breath and mostly unjudged."
+    },
+    {
+      "query_id": "82444",
+      "query": "portable foot tube",
+      "group": "retrieval",
+      "ndcg@10_bm25": 0.0,
+      "ndcg@10_final": 0.0911,
+      "reason": "Unclear query, broad labels",
+      "cause": "labels",
+      "explanation": "It is hard to say what a \"portable foot tube\" is. The labels accept foot pumps, a boot dryer, a sports-ball pump and an electric air pump. The funnel returns foot pumps, a foot bath and exercise tubes, which is a fair reading."
+    },
+    {
+      "query_id": "58050",
+      "query": "kids toys $5 or less",
+      "group": "retrieval",
+      "ndcg@10_bm25": 0.0,
+      "ndcg@10_final": 0.0,
+      "reason": "Needs data the catalog doesn't have",
+      "cause": "system",
+      "explanation": "ESCI has no prices, so \"$5 or less\" can't be answered. The words still get matched: a climbing slide \"5 ft or less\" ranks 7th. Seven products sold under the brand Fun Little Toys also fill the list, because their title is only the brand name, which looks like a perfect short match for \"kids toys\"."
+    },
+    {
+      "query_id": "1021",
+      "query": "1.75 leather belts without buckles",
+      "group": "l1_cut",
+      "ndcg@10_bm25": 0.2514,
+      "ndcg@10_final": 0.1491,
+      "reason": "Exclusion ignored",
+      "cause": "both",
+      "explanation": "The query wants a strap without a buckle. L1 rewards \"1.75\" and \"leather belts\", so belts with a roller buckle and a brass buckle take places 3 and 7, while a \"belt strap without belt buckle\" labelled Exact is at 312. Some labels are doubtful too: two of the five Exact products are belts with a slide buckle."
+    },
+    {
+      "query_id": "81711",
+      "query": "pointed coffee filters",
+      "group": "l1_cut",
+      "ndcg@10_bm25": 0.0378,
+      "ndcg@10_final": 0.0937,
+      "reason": "Synonym, and labels that disagree",
+      "cause": "both",
+      "explanation": "\"Pointed\" filters are cone filters, a link that no feature captures, so round and basket filters rank among them. The labels also split near-identical products: cone filters inside the top 10 are labelled Substitute or not at all, while similar ones at ranks 58 to 180 are Exact."
+    },
+    {
+      "query_id": "14910",
+      "query": "benchmade pocket knife replacement screws",
+      "group": "l1_cut",
+      "ndcg@10_bm25": 0.0,
+      "ndcg@10_final": 0.0132,
+      "reason": "Brand beats product type",
+      "cause": "both",
+      "explanation": "Nine of the top 10 carry the word Benchmade and eight are knives, not screws. The hybrid had a pack of knife-handle screws at rank 1; L1 pushed it to 11, most likely because it lacks the brand. The metric can't see this mistake: the Exact labels went to Kershaw, SOG and Victorinox pocket knives, which are not screws or Benchmade either."
+    },
+    {
+      "query_id": "52415",
+      "query": "i love you cards for her",
+      "group": "l2_order",
+      "ndcg@10_bm25": 1.0,
+      "ndcg@10_final": 0.5,
+      "reason": "Too few labels",
+      "cause": "labels",
+      "explanation": "Only one of 16 judged cards is labelled Exact, and the other 15, very similar romantic cards, are Irrelevant. The Exact card is third, behind two romantic birthday cards. Moving it from first to third halves the score."
+    },
+    {
+      "query_id": "58002",
+      "query": "kids sleep gummies without melatonin",
+      "group": "l2_order",
+      "ndcg@10_bm25": 0.2784,
+      "ndcg@10_final": 0.4904,
+      "reason": "Exclusion ignored",
+      "cause": "both",
+      "explanation": "Nine of the top 10 contain melatonin. The one melatonin-free product was first in dense retrieval and ends up fifth: the lexical features count \"melatonin\" as a match. The labels hide part of this: a gummy \"with Melatonin\" is labelled Exact."
+    },
+    {
+      "query_id": "91397",
+      "query": "seat cushion not memory foam",
+      "group": "l2_order",
+      "ndcg@10_bm25": 0.0514,
+      "ndcg@10_final": 0.128,
+      "reason": "Exclusion ignored",
+      "cause": "both",
+      "explanation": "All ten results are memory-foam cushions, exactly what the query rules out. The lexical features count \"memory foam\" as a match. Several memory-foam cushions are also labelled Exact; if the training labels are like this, they teach the same mistake."
+    },
+    {
+      "query_id": "95644",
+      "query": "soclean 2 cartridge filter kit",
+      "group": "regression",
+      "ndcg@10_bm25": 0.9439,
+      "ndcg@10_final": 0.6367,
+      "reason": "Too few labels",
+      "cause": "labels",
+      "explanation": "The two right products are in the first two places. The score drops because BM25F also had two other SoClean accessories (an adapter and a pre-wash, labelled Exact) in its top 10, and L1 replaced them with filter kits from other brands. Most shoppers would not call the new list much worse."
+    },
+    {
+      "query_id": "45211",
+      "query": "gift not included batteries",
+      "group": "regression",
+      "ndcg@10_bm25": 0.6653,
+      "ndcg@10_final": 0.1357,
+      "reason": "Matched the phrase, not the meaning",
+      "cause": "system",
+      "explanation": "Seven books titled \"Batteries Not Included\" or similar take the first seven places. They are also the first seven results of dense retrieval, and the rankers keep them there. BM25F did better here because it had gadgets that need batteries at the top."
+    },
+    {
+      "query_id": "4413",
+      "query": "4moms pack and play",
+      "group": "regression",
+      "ndcg@10_bm25": 0.6171,
+      "ndcg@10_final": 0.3135,
+      "reason": "Similar words, different product",
+      "cause": "both",
+      "explanation": "\"Pack and play\" is a type of travel cot. The bi-encoder puts a four-pack of Play-Doh at rank 6 and the final list keeps it at 4, and three swings and a bassinet by the same brand take four more places. The labels are odd as well: a mattress pad is the only Exact product, and the 4moms travel cots are Substitutes."
+    },
+    {
+      "query_id": "100812",
+      "query": "task chairs without arms 300 lb",
+      "group": "unjudged",
+      "ndcg@10_bm25": 0.0663,
+      "ndcg@10_final": 0.3102,
+      "reason": "Missing labels",
+      "cause": "labels",
+      "explanation": "A good list that scores 0.31. A chair is labelled Exact in blue and unjudged in burgundy, one place below. On judged products only the score is 0.95. The \"300 lb\" part is mostly ignored: only three of the ten listings mention 300 at all."
+    },
+    {
+      "query_id": "64792",
+      "query": "magic chef mini fridge without freezer",
+      "group": "unjudged",
+      "ndcg@10_bm25": 0.4661,
+      "ndcg@10_final": 0.4497,
+      "reason": "Exclusion ignored, and hidden by the labels",
+      "cause": "both",
+      "explanation": "Most results are Magic Chef fridges, which looks right, and the judged-only score is 0.95. But \"without freezer\" is ignored: the list includes a fridge-freezer and even an upright freezer, both labelled Exact. Here the labels make the system look better than it is."
+    }
+  ]
+}

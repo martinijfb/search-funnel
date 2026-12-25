@@ -1,0 +1,44 @@
+{
+  "name": "hybrid_bge-small-ft60_test",
+  "split": "test",
+  "config": {
+    "stage": "hybrid",
+    "model": "bge-small-ft60",
+    "ef_search": 1000,
+    "rrf_k": 100,
+    "dense_weight": 1.5,
+    "val_recall@500": 0.6993750869497507
+  },
+  "results": {
+    "recall@100": {
+      "mean": 0.5008980219022883,
+      "n": 8956
+    },
+    "recall@500": {
+      "mean": 0.6976335462051181,
+      "n": 8956
+    },
+    "recall@1000": {
+      "mean": 0.760862457932626,
+      "n": 8956
+    },
+    "ndcg@10": {
+      "mean": 0.3141296852119441,
+      "n": 8956
+    },
+    "unjudged@10": {
+      "mean": 0.6942273336310854,
+      "n": 8956
+    },
+    "recall@500_exact": {
+      "mean": 0.7666433470208349,
+      "n": 8955
+    },
+    "ndcg@10_judged": {
+      "mean": 0.750805922613647,
+      "n": 8956
+    }
+  },
+  "git_commit": "edb9f53",
+  "created": "2026-12-25T16:10:31+00:00"
+}

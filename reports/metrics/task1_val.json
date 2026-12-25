@@ -1,0 +1,43 @@
+{
+  "name": "task1_val",
+  "split": "val",
+  "config": {
+    "gains": {
+      "E": 1.0,
+      "S": 0.1,
+      "C": 0.01,
+      "I": 0.0
+    },
+    "cutoff": "whole judged list"
+  },
+  "results": {
+    "systems": {
+      "ce-minilm": {
+        "task1_ndcg": {
+          "mean": 0.8484488787264644,
+          "n": 2089
+        }
+      },
+      "ce-minilm-lambda": {
+        "task1_ndcg": {
+          "mean": 0.8686645748222477,
+          "n": 2089
+        }
+      }
+    },
+    "tests": [
+      {
+        "a": "ce-minilm",
+        "b": "ce-minilm-lambda",
+        "metric": "task1_ndcg",
+        "delta": 0.02021569609578335,
+        "ci_low": 0.016221993289637745,
+        "ci_high": 0.0243601936919706,
+        "p_value": 9.999000099990002e-05,
+        "n": 2089
+      }
+    ]
+  },
+  "git_commit": "edb9f53",
+  "created": "2026-12-25T16:10:18+00:00"
+}

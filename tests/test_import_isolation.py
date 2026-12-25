@@ -30,6 +30,10 @@ def loaded_after_import(module: str) -> set[str]:
         ("searchfunnel.ranking.eval_l2", {"torch", "faiss"}),  # reads saved cross-encoder scores
         ("searchfunnel.ranking.cross_encoder", {"faiss", "lightgbm"}),
         ("searchfunnel.training.cross_encoder", {"faiss", "lightgbm"}),
+        ("searchfunnel.retrieval.run_dense", {"torch", "lightgbm"}),
+        ("searchfunnel.ranking.run_ltr", {"torch", "faiss"}),
+        ("searchfunnel.eval.final", {"torch", "faiss", "lightgbm"}),
+        ("searchfunnel.eval.latency", {"torch", "faiss", "lightgbm"}),  # each command loads one
         ("searchfunnel.features.extract", {"torch", "faiss", "lightgbm"}),  # used by all
     ],
 )

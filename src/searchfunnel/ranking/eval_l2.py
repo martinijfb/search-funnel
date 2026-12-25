@@ -10,6 +10,7 @@ well a model orders Exact > Substitute > Complement > Irrelevant.
 Run: uv run python -m searchfunnel.ranking.eval_l2 compare <model> [<model> ...]
      uv run python -m searchfunnel.ranking.eval_l2 depth <model>
      uv run python -m searchfunnel.ranking.eval_l2 feature <model>
+     uv run python -m searchfunnel.ranking.eval_l2 task1 <split> <model> [<model> ...]
 """
 
 import json
@@ -192,6 +193,21 @@ def cmd_feature(model: str) -> None:
     )
 
 
+def cmd_task1(split: str, *models: str) -> None:
+    """ESCI Task 1 alone, comparable with published numbers. Each model against the one before."""
+    frames = {m: task1(ce_scores(m, split), split).to_frame("task1_ndcg") for m in models}
+    rows = {
+        m: {"task1_ndcg": {"mean": float(f.task1_ndcg.mean()), "n": int(f.task1_ndcg.count())}}
+        for m, f in frames.items()
+    }
+    results = tests(frames, list(zip(models, models[1:], strict=False)))
+    show(rows, results)
+    config = {"gains": PAPER_GAINS, "cutoff": "whole judged list"}
+    save_metrics(f"task1_{split}", split, config, {"systems": rows, "tests": results})
+
+
 if __name__ == "__main__":
     cmd, *rest = sys.argv[1:]
-    {"compare": cmd_compare, "depth": cmd_depth, "feature": cmd_feature}[cmd](*rest)
+    {"compare": cmd_compare, "depth": cmd_depth, "feature": cmd_feature, "task1": cmd_task1}[cmd](
+        *rest
+    )
