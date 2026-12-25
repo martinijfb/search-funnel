@@ -26,6 +26,10 @@ def loaded_after_import(module: str) -> set[str]:
         ("searchfunnel.training.leakage_check", {"faiss", "lightgbm"}),
         ("searchfunnel.features.build", {"torch", "faiss", "lightgbm"}),
         ("searchfunnel.ranking.ablate", {"torch", "faiss"}),  # imports every ranking module
+        ("searchfunnel.ranking.l1_lists", {"torch", "faiss"}),
+        ("searchfunnel.ranking.eval_l2", {"torch", "faiss"}),  # reads saved cross-encoder scores
+        ("searchfunnel.ranking.cross_encoder", {"faiss", "lightgbm"}),
+        ("searchfunnel.training.cross_encoder", {"faiss", "lightgbm"}),
         ("searchfunnel.features.extract", {"torch", "faiss", "lightgbm"}),  # used by all
     ],
 )

@@ -31,6 +31,7 @@ SPLITS = ("train", "val", "test")
 # and the LTR models train on the other. An encoder scores the queries it was fine-tuned on
 # too well (see reports/phase3_leakage.md), so LTR must learn from queries it never saw.
 ENCODER_PERCENT = 60
+TRAIN_PARTS = ("encoder", "ltr")
 
 PRODUCT_COLUMNS = {
     "product_id": "product_id",
@@ -141,7 +142,7 @@ def train_part(query: str) -> str:
 
 
 def load_train_part(part: str) -> pd.DataFrame:
-    assert part in ("encoder", "ltr")
+    assert part in TRAIN_PARTS
     q = load_queries("train")
     return q[q["query"].map(train_part) == part].reset_index(drop=True)
 

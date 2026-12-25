@@ -1,5 +1,5 @@
 .PHONY: data test lint baselines schema web-build bm25 dense-% dense-eval train-biencoder \
-	leakage ltr ablate
+	leakage ltr ablate l1-lists ce-% l2-eval
 
 data:        ## download ESCI + build splits and qrels
 	uv run python -m searchfunnel.data.download
@@ -53,3 +53,27 @@ ltr:         ## candidates -> features -> L1 rankers (needs dense-bge-small-ft60
 ablate:      ## drop-one-group ablation + SHAP, then reports/phase3_ltr.md
 	uv run python -m searchfunnel.ranking.ablate lambdamart_zero
 	uv run python -m searchfunnel.ranking.report_ltr
+
+# Cross-encoder (L2). Torch steps (train, score, latency) and LightGBM steps (lists, eval)
+# are separate processes, like the dense steps above.
+CE = uv run python -m searchfunnel.ranking.cross_encoder
+L2 = uv run python -m searchfunnel.ranking.eval_l2
+l1-lists:    ## L1's top 100 per query: what the cross-encoder trains on and re-ranks
+	uv run python -m searchfunnel.retrieval.candidates encoder
+	uv run python -m searchfunnel.features.build encoder
+	uv run python -m searchfunnel.ranking.l1_lists val ltr encoder
+
+ce-%:        ## fine-tune MiniLM with recipe % (lambda, bce, bce-top50, bce-mixed) and score val
+	uv run python -m searchfunnel.training.cross_encoder ce-minilm $*
+	$(CE) score ce-minilm-$* val
+
+l2-eval:     ## compare on val, add the score to LightGBM, time it, reports/phase4_cross_encoder.md
+	$(CE) score ce-minilm val
+	$(CE) score ce-bge-base val 50
+	$(CE) score ce-minilm-lambda ltr 50
+	$(L2) compare ce-bge-base ce-minilm ce-minilm-bce-mixed ce-minilm-bce-top50 \
+		ce-minilm-lambda ce-minilm-bce
+	$(L2) depth ce-minilm-lambda
+	$(L2) feature ce-minilm-lambda
+	$(CE) latency ce-minilm-lambda ce-bge-base
+	uv run python -m searchfunnel.ranking.report_l2

@@ -1,0 +1,6 @@
+{
+  "cross_encoder": "ce-minilm-lambda",
+  "ranker": "lgbm_ce_zero",
+  "input_depth": 50,
+  "output_depth": 10
+}
