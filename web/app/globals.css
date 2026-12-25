@@ -1,85 +1,143 @@
 @import "tailwindcss";
 
-/* Colours are roles, with a light and a dark step each. Series colours are only for marks,
-   never for text. Relevance labels run blue (relevant) to red (irrelevant) through grey. */
+/* White, ink and one blue. Blue marks what matters: the final system, the products that survive, the
+   relevant ones. Everything it is compared with is grey. Relevance labels run from blue (relevant)
+   to red (irrelevant) through grey. */
 :root {
   color-scheme: light;
-  --plane: #f9f9f9;
-  --surface: #ffffff;
-  --ink: #191919;
-  --ink-2: #666666;
-  --hairline: #e7e7e7;
-  --axis: #c2c2c2;
-  --accent: #257de0;
-  --accent-ink: #1757ac;
-  --wash: #eef5fd;
-  --series-2: #f47230;
-  --series-3: #00b894;
-  --series-4: #f2a600;
-  --series-5: #ee7fac;
-  --rel-e: #1757ac;
-  --rel-s: #6aabf1;
-  --rel-c: #b5b5b5;
-  --rel-i: #c93a3b;
+  --plane: #ffffff;
+  --tint: #eff4fe;
+  --funnel: #e9f0fe;
+  --ink: #15171c;
+  --ink-2: #5d6470;
+  --hairline: #e7e9ed;
+  --axis: #b8bdc7;
+  --mute: #c9ced7;
+  --accent: #2457d6;
+  --rel-e: #2457d6;
+  --rel-s: #86aaf4;
+  --rel-c: #7b818b;
+  --rel-i: #d1493f;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
     color-scheme: dark;
-    --plane: #0b0b0b;
-    --surface: #191919;
-    --ink: #efefef;
-    --ink-2: #9c9c9c;
-    --hairline: #303030;
-    --axis: #474747;
-    --accent: #338ced;
-    --accent-ink: #84b9f3;
-    --wash: #14243a;
-    --series-2: #e76624;
-    --series-3: #00a888;
-    --series-4: #d28e05;
-    --series-5: #e24d8b;
-    --rel-e: #2370cd;
-    --rel-s: #9dc8f7;
-    --rel-c: #8a8a8a;
-    --rel-i: #c93a3b;
+    --plane: #16181c;
+    --tint: #1e2636;
+    --funnel: #1f2a41;
+    --ink: #eceef1;
+    --ink-2: #a0a6b1;
+    --hairline: #2b2f36;
+    --axis: #5a606b;
+    --mute: #4b515c;
+    --accent: #6f9bff;
+    --rel-e: #5b8cff;
+    --rel-s: #b4cbff;
+    --rel-c: #7d828a;
+    --rel-i: #f07a6e;
   }
 }
 
 @theme inline {
   --color-plane: var(--plane);
-  --color-surface: var(--surface);
+  --color-tint: var(--tint);
   --color-ink: var(--ink);
   --color-ink-2: var(--ink-2);
   --color-hairline: var(--hairline);
   --color-axis: var(--axis);
+  --color-mute: var(--mute);
   --color-accent: var(--accent);
-  --color-accent-ink: var(--accent-ink);
-  --color-wash: var(--wash);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-instrument);
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.35;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.4;
+  --text-base: 1rem;
+  --text-base--line-height: 1.6;
 }
 
 body {
   background: var(--plane);
   color: var(--ink);
   font-family: var(--font-sans), system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
-/* A wide table shows a shadow on the side where there is more to scroll to. */
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+/* The one page width. */
+@utility wrap {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 78rem;
+  padding-inline: clamp(1rem, 4vw, 2.5rem);
+}
+
+/* Heading and intro on the left, the figure or text on the right. */
+@utility split {
+  @media (width >= 64rem) {
+    display: grid;
+    grid-template-columns: 20rem minmax(0, 1fr);
+    column-gap: 4.5rem;
+  }
+}
+
+@utility link {
+  color: var(--accent);
+  &:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+}
+
+/* On small screens, a wide table shows a shadow on the side where there is more to scroll to. */
 .scroll-x {
-  --bg: var(--surface);
   overflow-x: auto;
-  background:
-    linear-gradient(to right, var(--bg) 40%, transparent) left / 40px 100%,
-    linear-gradient(to left, var(--bg) 40%, transparent) right / 40px 100%,
-    linear-gradient(to right, var(--axis), transparent) left / 10px 100%,
-    linear-gradient(to left, var(--axis), transparent) right / 10px 100%;
-  background-repeat: no-repeat;
-  background-attachment: local, local, scroll, scroll;
+  @media (width < 64rem) {
+    background:
+      linear-gradient(to right, var(--plane) 40%, transparent) -1px 0 / 42px 100%,
+      linear-gradient(to left, var(--plane) 40%, transparent) right -1px top 0 / 42px 100%,
+      linear-gradient(to right, var(--axis), transparent) left / 6px 100%,
+      linear-gradient(to left, var(--axis), transparent) right / 6px 100%;
+    background-repeat: no-repeat;
+    background-attachment: local, local, scroll, scroll;
+  }
+}
+
+p {
+  text-wrap: pretty;
 }
 
 :focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+/* Products run through the funnel once, when a query is opened. */
+@keyframes run {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .run {
+    stroke-dasharray: 1;
+    animation: run 0.9s cubic-bezier(0.4, 0, 0.2, 1) backwards;
+  }
+  .appear {
+    animation: appear 0.3s backwards;
+  }
 }

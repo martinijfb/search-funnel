@@ -82,14 +82,14 @@ export function LineChart({
               strokeLinecap="round"
             />
             {s.points.map((p) => (
-              <circle key={p.x} cx={px(p.x)} cy={py(p.y)} r={4} fill={s.color} stroke="var(--surface)" strokeWidth={2} />
+              <circle key={p.x} cx={px(p.x)} cy={py(p.y)} r={3.5} fill={s.color} stroke="var(--plane)" strokeWidth={2} />
             ))}
           </g>
         ))}
       </svg>
       {at !== null && (
         <div
-          className="pointer-events-none absolute top-0 z-10 rounded-md border border-hairline bg-surface px-2.5 py-1.5 text-xs shadow-md"
+          className="pointer-events-none absolute top-0 z-10 rounded-md border border-hairline bg-plane px-2.5 py-1.5 text-xs shadow-lg"
           style={px(at) > width / 2 ? { right: width - px(at) + 10 } : { left: px(at) + 10 }}
         >
           <div className="text-ink-2">

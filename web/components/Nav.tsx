@@ -15,9 +15,14 @@ const PAGES = [
 export function Nav() {
   const path = usePathname();
   return (
-    <nav className="border-b border-hairline bg-surface">
-      <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center gap-x-6 gap-y-1 px-4 py-3 text-sm">
-        <Link href="/" className="font-semibold">
+    <nav className="border-b border-hairline" aria-label="Pages">
+      <div className="wrap flex flex-wrap items-center gap-x-7 gap-y-1 py-3.5 text-sm">
+        <Link href="/" className="flex items-center gap-2 text-base font-semibold max-sm:-order-2 max-sm:basis-[calc(100%-6rem)]">
+          <svg width="18" height="16" viewBox="0 0 18 16" fill="var(--accent)" aria-hidden="true">
+            <rect width="18" height="3.5" rx="1.75" />
+            <rect x="3.5" y="6.25" width="11" height="3.5" rx="1.75" />
+            <rect x="6.75" y="12.5" width="4.5" height="3.5" rx="1.75" />
+          </svg>
           Search Funnel
         </Link>
         {PAGES.map(([href, name]) => (
@@ -25,13 +30,13 @@ export function Nav() {
             key={href}
             href={href}
             aria-current={path === href ? "page" : undefined}
-            className="text-ink-2 hover:text-ink aria-[current=page]:text-ink aria-[current=page]:underline aria-[current=page]:underline-offset-4"
+            className="py-1 text-ink-2 hover:text-ink aria-[current=page]:font-semibold aria-[current=page]:text-ink"
           >
             {name}
           </Link>
         ))}
-        <a href={REPO} className="text-ink-2 hover:text-ink sm:ml-auto">
-          Code on GitHub
+        <a href={REPO} className="py-1 text-ink-2 hover:text-ink max-sm:-order-1 sm:ml-auto">
+          GitHub
         </a>
       </div>
     </nav>

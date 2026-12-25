@@ -1,38 +1,30 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useEffect, useState } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 
-import { FunnelView } from "@/components/FunnelView";
+import { Flow } from "@/components/Flow";
+import { QueryPicker } from "@/components/QueryPicker";
+import { StageDetails } from "@/components/StageDetails";
 import type { QueryEntry } from "@/lib/data";
 import type { SearchResponse } from "@/lib/schema";
-import { API, signed } from "@/lib/site";
+import { API } from "@/lib/site";
 
-const GROUPS: Record<string, { name: string; test: (q: QueryEntry) => boolean }> = {
-  all: { name: "All queries", test: () => true },
-  failures: { name: "Written-up failures", test: (q) => q.failure !== null },
-  exclusions: { name: "Exclusions (“without”, “not”)", test: (q) => q.source === "negations" },
-  nomatch: { name: "No product has every word", test: (q) => q.fullMatches === "0" },
-  broad: { name: "1,000+ products have every word", test: (q) => q.fullMatches === "1000+" },
-};
-
-type Props = { entries: QueryEntry[]; initial: SearchResponse };
+type Props = { entries: QueryEntry[]; initial: SearchResponse; children: ReactNode };
 
 /** Reads the query from the URL (`/?q=<query id>`), so every result can be linked to. */
 export function ExplorerFromUrl(props: Props) {
-  return <Explorer {...props} id={useSearchParams().get("q") ?? undefined} ready />;
+  return <Explorer {...props} id={useSearchParams().get("q") ?? undefined} />;
 }
 
-/** `ready` is false in the prerendered HTML, where submitting the form would reload the page. */
-export function Explorer({ entries, initial, id, ready }: Props & { id?: string; ready?: boolean }) {
+/** The first screen (`children` is its title) and, under it, the numbers of the same query. */
+export function Explorer({ entries, initial, children, id }: Props & { id?: string }) {
   const entry = entries.find((e) => e.id === id) ?? entries.find((e) => e.id === initial.query_id)!;
-  const [saved, setSaved] = useState<Record<string, SearchResponse>>({
-    [String(initial.query_id)]: initial,
-  });
+  const [saved, setSaved] = useState<Record<string, SearchResponse>>({ [String(initial.query_id)]: initial });
   const [failed, setFailed] = useState<string | null>(null);
   const [live, setLive] = useState<SearchResponse | null>(null);
-  const [group, setGroup] = useState("all");
-  const [filter, setFilter] = useState("");
+  const [state, setState] = useState<"idle" | "busy" | "failed">("idle");
+  const [active, setActive] = useState<string | null>(null);
 
   const cached: SearchResponse | undefined = saved[entry.id];
   useEffect(() => {
@@ -45,142 +37,70 @@ export function Explorer({ entries, initial, id, ready }: Props & { id?: string;
     return () => abort.abort();
   }, [entry.id, cached]);
 
-  const listed = entries.filter(
-    (e) => GROUPS[group].test(e) && e.query.toLowerCase().includes(filter.trim().toLowerCase()),
-  );
   const pick = (e: QueryEntry) => {
     setLive(null);
     setFailed(null);
+    setState("idle");
     window.history.replaceState(null, "", `?q=${e.id}`);
   };
-  const res = live ?? cached;
-
-  return (
-    <div>
-      {API && <LiveSearch onResult={setLive} ready={ready ?? false} />}
-      <div className="grid gap-6 lg:grid-cols-[17rem_minmax(0,1fr)]">
-        <aside className="text-sm">
-          <label className="block text-ink-2" htmlFor="group">
-            {entries.length} saved test queries
-          </label>
-          <select
-            id="group"
-            value={group}
-            onChange={(e) => setGroup(e.target.value)}
-            className="mt-1 w-full rounded-lg border border-hairline bg-surface px-3 py-2"
-          >
-            {Object.entries(GROUPS).map(([key, g]) => (
-              <option key={key} value={key}>
-                {g.name} ({entries.filter(g.test).length})
-              </option>
-            ))}
-          </select>
-          <input
-            type="search"
-            value={filter}
-            onChange={(e) => setFilter(e.target.value)}
-            placeholder="Filter the list"
-            aria-label="Filter the list"
-            className="mt-2 w-full rounded-lg border border-hairline bg-surface px-3 py-2 placeholder:text-ink-2"
-          />
-          <ul className="mt-2 h-56 overflow-y-auto rounded-lg border border-hairline bg-surface lg:h-[36rem]">
-            {listed.map((e) => (
-              <li key={e.id}>
-                <button
-                  type="button"
-                  onClick={() => pick(e)}
-                  aria-current={!live && e.id === entry.id ? "true" : undefined}
-                  className="flex w-full cursor-pointer items-baseline gap-2 px-3 py-1.5 text-left hover:bg-wash aria-[current=true]:bg-wash aria-[current=true]:font-medium"
-                >
-                  <span className="min-w-0 flex-1 break-words">{e.query}</span>
-                  <span className="text-xs text-ink-2 tabular-nums">
-                    {signed(e.ndcg.l2 - e.ndcg.bm25, 2)}
-                  </span>
-                </button>
-              </li>
-            ))}
-            {listed.length === 0 && <li className="px-3 py-2 text-ink-2">No query matches.</li>}
-          </ul>
-          <p className="mt-2 text-xs text-ink-2">
-            The number is the change in NDCG@10 from BM25F to the full funnel.
-          </p>
-        </aside>
-        <div className="min-w-0" aria-live="polite">
-          <h3 className="text-2xl font-semibold tracking-tight">{live ? live.query : entry.query}</h3>
-          {!live && entry.failure && (
-            <p className="mt-1 text-sm">
-              <a href={`/failures#q${entry.id}`} className="text-accent-ink underline underline-offset-2">
-                Failure case: {entry.failure}
-              </a>
-            </p>
-          )}
-          <div className="mt-4">
-            {res ? (
-              <FunnelView key={live ? `live:${live.query}` : entry.id} res={res} />
-            ) : failed === entry.id ? (
-              <p className="text-sm">The saved result didn&rsquo;t load. Reload the page to try again.</p>
-            ) : (
-              <p className="text-sm text-ink-2">Loading…</p>
-            )}
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function LiveSearch({
-  onResult,
-  ready,
-}: {
-  onResult: (res: SearchResponse) => void;
-  ready: boolean;
-}) {
-  const [state, setState] = useState<"idle" | "busy" | "failed">("idle");
-  async function search(form: FormData) {
-    const q = String(form.get("q")).trim();
-    if (!q) return;
+  const search = async (q: string) => {
     setState("busy");
     try {
       const r = await fetch(`${API}/search?${new URLSearchParams({ q })}`);
       if (!r.ok) throw new Error(String(r.status));
-      onResult(await r.json());
+      setLive(await r.json());
       setState("idle");
     } catch {
       setState("failed");
     }
-  }
+  };
+  const res = live ?? cached;
+  const key = live ? `live:${live.query}` : entry.id;
+
   return (
-    <form
-      className="mb-6"
-      onSubmit={(e) => {
-        e.preventDefault();
-        search(new FormData(e.currentTarget));
-      }}
-    >
-      <div className="flex gap-2">
-        <input
-          name="q"
-          type="search"
-          required
-          maxLength={300}
-          placeholder="Search the demo catalog, for example “usb c hub”"
-          aria-label="Live search"
-          className="min-w-0 flex-1 rounded-lg border border-hairline bg-surface px-4 py-2.5 placeholder:text-ink-2"
-        />
-        <button
-          type="submit"
-          disabled={!ready || state === "busy"}
-          className="cursor-pointer rounded-lg bg-accent-ink px-5 py-2.5 font-medium text-surface disabled:opacity-60"
-        >
-          Search
-        </button>
-      </div>
-      {state === "failed" && (
-        <p className="mt-2 text-sm">
-          The search API at {API} didn&rsquo;t answer. Is <code>make demo</code> still running?
-        </p>
-      )}
-    </form>
+    <>
+      <header>
+        <div className="wrap pt-10 lg:pt-14">
+          <div className="grid items-end gap-x-16 gap-y-7 lg:grid-cols-[minmax(0,1fr)_31rem]">
+            <div>{children}</div>
+            <div>
+              <QueryPicker
+                entries={entries}
+                current={live ? live.query : entry.query}
+                onPick={pick}
+                onSearch={API ? search : undefined}
+                busy={state === "busy"}
+              />
+            </div>
+          </div>
+          <div className="mt-12 min-h-[32rem]" id="explore">
+            <p className="sr-only" aria-live="polite">
+              {res ? `Results for ${res.query}` : "Loading"}
+            </p>
+            {state === "failed" && (
+              <p className="mb-4 font-semibold">
+                The search API at {API} didn&rsquo;t answer. Is <code>make demo</code> still running?
+              </p>
+            )}
+            {!live && entry.failure && (
+              <p className="mb-5">
+                This is a written-up failure:{" "}
+                <a href={`/failures#q${entry.id}`} className="link">
+                  {entry.failure}
+                </a>
+              </p>
+            )}
+            {res ? (
+              <Flow key={key} res={res} active={active} onActive={setActive} />
+            ) : failed === entry.id ? (
+              <p>The saved result didn&rsquo;t load. Reload the page to try again.</p>
+            ) : (
+              <p>Loading…</p>
+            )}
+          </div>
+        </div>
+      </header>
+      {res && <StageDetails key={key} res={res} active={active} onActive={setActive} />}
+    </>
   );
 }
