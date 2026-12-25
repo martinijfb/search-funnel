@@ -29,12 +29,14 @@ def write_run(run: Run, path: Path, tag: str, depth: int | None = None) -> None:
                 f.write(f"{qid} Q0 {docid} {rank} {run[qid][docid]:.6f} {tag}\n")
 
 
-def read_run(path: Path) -> Run:
+def read_run(path: Path, depth: int | None = None) -> Run:
+    """`depth` keeps only the file's top ranks, so deep runs don't have to fit in memory."""
     run: Run = {}
     with open(path) as f:
         for line in f:
-            qid, _, docid, _, score, _ = line.split()
-            run.setdefault(qid, {})[docid] = float(score)
+            qid, _, docid, rank, score, _ = line.split()
+            if depth is None or int(rank) <= depth:
+                run.setdefault(qid, {})[docid] = float(score)
     return run
 
 

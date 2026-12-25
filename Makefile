@@ -1,5 +1,5 @@
 .PHONY: data test lint baselines schema web-build bm25 dense-% dense-eval train-biencoder \
-	leakage ltr ablate l1-lists ce-% l2-eval
+	leakage ltr ablate l1-lists ce-% l2-eval test-runs latency final
 
 data:        ## download ESCI + build splits and qrels
 	uv run python -m searchfunnel.data.download
@@ -77,3 +77,29 @@ l2-eval:     ## compare on val, add the score to LightGBM, time it, reports/phas
 	$(L2) feature ce-minilm-lambda
 	$(CE) latency ce-minilm-lambda ce-bge-base
 	uv run python -m searchfunnel.ranking.report_l2
+
+# Phase 5. The test split is for these tables only: never tune on what they show.
+FT60 = artifacts/models/bge-small-ft60
+test-runs:   ## every system's run on the test split, from the frozen configs and models
+	uv run python -m searchfunnel.retrieval.run_bm25 test
+	$(DENSE) queries bge-small-ft60 test $(FT60)
+	$(DENSE) queries bge-small test
+	uv run python -m searchfunnel.retrieval.candidates test
+	uv run python -m searchfunnel.retrieval.run_dense bge-small test
+	uv run python -m searchfunnel.features.build test
+	uv run python -m searchfunnel.ranking.run_ltr l1 test
+	uv run python -m searchfunnel.ranking.l1_lists test
+	$(CE) score ce-minilm-lambda test 50
+	$(CE) score ce-minilm test 50
+	uv run python -m searchfunnel.ranking.run_ltr l2 test
+
+latency:     ## time every stage on 200 val queries; run it with nothing else going on
+	for part in retrieval rank torch combine; do \
+		uv run python -m searchfunnel.eval.latency $$part || exit 1; done
+
+final:       ## metrics, breakdowns, reports/phase5_final.md (needs test-runs and latency)
+	uv run python -m searchfunnel.eval.final val
+	uv run python -m searchfunnel.eval.final test
+	$(L2) task1 test ce-minilm ce-minilm-lambda
+	uv run python -m searchfunnel.eval.failures test
+	uv run python -m searchfunnel.eval.report_final
